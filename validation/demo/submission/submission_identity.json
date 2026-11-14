@@ -1,0 +1,7 @@
+{
+  "schema": "rsi_atlas_submission_v1",
+  "task_id": "toy-threshold",
+  "task_version": "demo-v1",
+  "public_manifest_sha256": "9d81bb5ad5a0a8f2960b432e56da13bcbea4a811a7dd20cc5fd300e74ef4054e",
+  "synthetic": true
+}

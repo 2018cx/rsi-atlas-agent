@@ -1,0 +1,14 @@
+{
+  "status": "demo_completed",
+  "synthetic": true,
+  "runner": "local",
+  "demo_score": 75.0,
+  "formal_model_score": null,
+  "release_eligible": false,
+  "output": "/private/tmp/rsi-atlas-agent-downstream-v2/validation/demo",
+  "scored_seeds": [
+    11,
+    29
+  ],
+  "negative_cases_rejected": 2
+}

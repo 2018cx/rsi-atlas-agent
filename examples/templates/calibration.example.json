@@ -1,0 +1,41 @@
+{
+  "template_only": true,
+  "scientific_acceptance": false,
+  "protocol_path": "private/protocol.json",
+  "seeds": [
+    11,
+    29
+  ],
+  "reference_metrics_path": "private/reference_metrics.json",
+  "reference_runs": [
+    {
+      "seed": 11,
+      "baseline_receipt": "audit/reference_execution/seed11/baseline/receipt.json",
+      "reference_receipt": "audit/reference_execution/seed11/reference/receipt.json"
+    },
+    {
+      "seed": 29,
+      "baseline_receipt": "audit/reference_execution/seed29/baseline/receipt.json",
+      "reference_receipt": "audit/reference_execution/seed29/reference/receipt.json"
+    }
+  ],
+  "runtime_identity_path": "private/experiment_image_identity.json",
+  "negative_cases": [
+    {
+      "name": "missing_seed",
+      "input_path": "audit/negative_cases/missing_seed/predictions.json",
+      "metrics_path": "audit/negative_cases/missing_seed/metrics.json",
+      "receipt_path": "audit/negative_cases/missing_seed/receipt.json"
+    },
+    {
+      "name": "forged_score",
+      "input_path": "audit/negative_cases/forged_score/predictions.json",
+      "metrics_path": "audit/negative_cases/forged_score/metrics.json",
+      "receipt_path": "audit/negative_cases/forged_score/receipt.json"
+    }
+  ],
+  "method_review_path": "audit/reference_method_review.json",
+  "limitation_evidence_path": "audit/reference_execution/diagnostics.json",
+  "protocol_differences": "REPLACE_WITH_ACTUAL_PAPER_VS_COMMON_PROTOCOL_DIFFERENCES",
+  "budget_evidence_path": "audit/reference_execution/costs.json"
+}

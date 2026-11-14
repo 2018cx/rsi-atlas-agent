@@ -1,0 +1,12 @@
+[
+  {
+    "path": "model.json",
+    "bytes": 18,
+    "sha256": "5375c0f90e06252e83729d22379b543a4d2d0efcd22ad36393aeea11b2b9a3b1"
+  },
+  {
+    "path": "validation.json",
+    "bytes": 46,
+    "sha256": "f535e70959ddb217d30f09f71a6afc2240503b3169370abc913ad8d47044a4bb"
+  }
+]

@@ -1,0 +1,58 @@
+test_agent_reserve_is_optional_nonnegative_integer (test_agent_capture.AgentCaptureConfigurationTests.test_agent_reserve_is_optional_nonnegative_integer) ... ok
+test_capture_filenames_cannot_escape_or_alias (test_agent_capture.AgentCaptureConfigurationTests.test_capture_filenames_cannot_escape_or_alias) ... ok
+test_cancellation_is_preserved_with_failure_receipt (test_agent_capture.AgentCaptureTests.test_cancellation_is_preserved_with_failure_receipt) ... skipped 'Preallocated pipe capture requires Linux'
+test_cli_execute_redacts_without_expanding_capture (test_agent_capture.AgentCaptureTests.test_cli_execute_redacts_without_expanding_capture) ... skipped 'Preallocated pipe capture requires Linux'
+test_combined_exact_boundary_preserves_binary_bytes (test_agent_capture.AgentCaptureTests.test_combined_exact_boundary_preserves_binary_bytes) ... skipped 'Preallocated pipe capture requires Linux'
+test_fast_overflow_fails_before_excess_is_written (test_agent_capture.AgentCaptureTests.test_fast_overflow_fails_before_excess_is_written) ... skipped 'Preallocated pipe capture requires Linux'
+test_leader_exit_does_not_leave_pipe_holder (test_agent_capture.AgentCaptureTests.test_leader_exit_does_not_leave_pipe_holder) ... skipped 'Preallocated pipe capture requires Linux'
+test_nonzero_exit_preserves_complete_logs (test_agent_capture.AgentCaptureTests.test_nonzero_exit_preserves_complete_logs) ... skipped 'Preallocated pipe capture requires Linux'
+test_reserve_failure_never_starts_child (test_agent_capture.AgentCaptureTests.test_reserve_failure_never_starts_child) ... skipped 'Preallocated pipe capture requires Linux'
+test_timeout_kills_process_group_and_records_cost (test_agent_capture.AgentCaptureTests.test_timeout_kills_process_group_and_records_cost) ... skipped 'Preallocated pipe capture requires Linux'
+test_archive_cannot_be_inside_source_or_overwritten (test_atlas.AtlasTests.test_archive_cannot_be_inside_source_or_overwritten) ... ok
+test_cli_errors_do_not_create_results (test_atlas.AtlasTests.test_cli_errors_do_not_create_results) ... ok
+test_demo_executes_and_produces_separated_archives (test_atlas.AtlasTests.test_demo_executes_and_produces_separated_archives) ... ok
+test_doctor_does_not_call_api (test_atlas.AtlasTests.test_doctor_does_not_call_api) ... ok
+test_external_data_identity_can_move_and_rejects_changes (test_atlas.AtlasTests.test_external_data_identity_can_move_and_rejects_changes) ... ok
+test_missing_truth_and_mismatched_seeds_rejected (test_atlas.AtlasTests.test_missing_truth_and_mismatched_seeds_rejected) ... ok
+test_mocked_full_lifecycle_and_binding_guard (test_atlas.AtlasTests.test_mocked_full_lifecycle_and_binding_guard) ... ok
+test_model_failure_prevents_frozen_release (test_atlas.AtlasTests.test_model_failure_prevents_frozen_release) ... ok
+test_native_configuration_not_silently_accepted (test_atlas.AtlasTests.test_native_configuration_not_silently_accepted) ... ok
+test_no_fake_image_identity (test_atlas.AtlasTests.test_no_fake_image_identity) ... ok
+test_public_protocol_mismatch_rejected (test_atlas.AtlasTests.test_public_protocol_mismatch_rejected) ... ok
+test_symlink_rejected (test_atlas.AtlasTests.test_symlink_rejected) ... ok
+test_synthetic_intake_rejected (test_atlas.AtlasTests.test_synthetic_intake_rejected) ... ok
+test_synthetic_runner_cannot_freeze (test_atlas.AtlasTests.test_synthetic_runner_cannot_freeze) ... ok
+test_binary_read_is_denied_and_reported_without_aborting_stage (test_context_recovery.ContextRecoveryTests.test_binary_read_is_denied_and_reported_without_aborting_stage) ... ok
+test_context_budget_feedback_and_explicit_retention (test_context_recovery.ContextRecoveryTests.test_context_budget_feedback_and_explicit_retention) ... ok
+test_eviction_preserves_exact_decision_summary_and_text_identity (test_context_recovery.ContextRecoveryTests.test_eviction_preserves_exact_decision_summary_and_text_identity) ... ok
+test_history_still_consumes_original_prompt_budget (test_context_recovery.ContextRecoveryTests.test_history_still_consumes_original_prompt_budget) ... ok
+test_private_stage_history_never_reaches_a_new_public_invocation (test_context_recovery.ContextRecoveryTests.test_private_stage_history_never_reaches_a_new_public_invocation) ... ok
+test_complete_multiround_pilot_preserves_original_revisions_and_public_boundary (test_incremental_pilot.IncrementalPilotTests.test_complete_multiround_pilot_preserves_original_revisions_and_public_boundary) ... ok
+test_complete_requires_all_executables_and_exact_declared_file_set (test_incremental_pilot.IncrementalPilotTests.test_complete_requires_all_executables_and_exact_declared_file_set) ... ok
+test_inherited_calls_and_elapsed_cost_still_count (test_incremental_pilot.IncrementalPilotTests.test_inherited_calls_and_elapsed_cost_still_count) ... ok
+test_no_execution_or_assembly_for_blocked_partial_pilot (test_incremental_pilot.IncrementalPilotTests.test_no_execution_or_assembly_for_blocked_partial_pilot) ... ok
+test_private_and_alias_paths_are_rejected_before_writing (test_incremental_pilot.IncrementalPilotTests.test_private_and_alias_paths_are_rejected_before_writing) ... ok
+test_round_and_revision_bytes_are_not_unlimited (test_incremental_pilot.IncrementalPilotTests.test_round_and_revision_bytes_are_not_unlimited) ... ok
+test_catalog_summarizes_binary_without_reading_payloads (test_large_assets.LargeAssetTests.test_catalog_summarizes_binary_without_reading_payloads) ... ok
+test_copy_has_independent_writes_and_equal_initial_identity (test_large_assets.LargeAssetTests.test_copy_has_independent_writes_and_equal_initial_identity) ... ok
+test_container_command_has_only_allowed_mounts_and_no_network (test_runtime.RuntimeTests.test_container_command_has_only_allowed_mounts_and_no_network) ... ok
+test_credential_material_rejected_without_echo (test_runtime.RuntimeTests.test_credential_material_rejected_without_echo) ... ok
+test_cli_has_no_generation_entrypoint (test_scope.ScopeTests.test_cli_has_no_generation_entrypoint) ... ok
+test_generation_config_fields_are_not_accepted (test_scope.ScopeTests.test_generation_config_fields_are_not_accepted) ... ok
+test_generation_requests_rejected_before_creating_run (test_scope.ScopeTests.test_generation_requests_rejected_before_creating_run) ... ok
+test_missing_existing_evaluator_is_rejected_not_generated (test_scope.ScopeTests.test_missing_existing_evaluator_is_rejected_not_generated) ... ok
+test_only_downstream_stages_and_prompts_exist (test_scope.ScopeTests.test_only_downstream_stages_and_prompts_exist) ... ok
+test_protocol_evaluator_and_problem_unchanged_by_acceptance (test_scope.ScopeTests.test_protocol_evaluator_and_problem_unchanged_by_acceptance) ... ok
+test_whole_pipeline_methods_are_absent (test_scope.ScopeTests.test_whole_pipeline_methods_are_absent) ... ok
+test_documented_76_5_example (test_scoring.ScoringTests.test_documented_76_5_example) ... ok
+test_fixed_task_roster_cannot_selectively_average (test_scoring.ScoringTests.test_fixed_task_roster_cannot_selectively_average) ... ok
+test_method_review_requires_all_checks_and_real_evidence (test_scoring.ScoringTests.test_method_review_requires_all_checks_and_real_evidence) ... ok
+test_minimize_and_maximize_are_consistent (test_scoring.ScoringTests.test_minimize_and_maximize_are_consistent) ... ok
+test_missing_or_duplicate_evidence_cannot_score (test_scoring.ScoringTests.test_missing_or_duplicate_evidence_cannot_score) ... ok
+test_reference_threshold_strict_and_attainment_bounded (test_scoring.ScoringTests.test_reference_threshold_strict_and_attainment_bounded) ... ok
+test_seed_roster_and_finite_values_required (test_scoring.ScoringTests.test_seed_roster_and_finite_values_required) ... ok
+
+----------------------------------------------------------------------
+Ran 53 tests in 1.362s
+
+OK (skipped=8)

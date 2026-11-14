@@ -1,0 +1,27 @@
+[
+  {
+    "path": "assets/train.json",
+    "bytes": 617,
+    "sha256": "8e64d2a2f787816c65de12a503309e04ec44d64f89f0098ba373d9ecad18fde1"
+  },
+  {
+    "path": "assets/validation.json",
+    "bytes": 339,
+    "sha256": "10ddb37187ae8453e96011d78e69b52a9d0706b5c82ee30f87ad101fe3f93652"
+  },
+  {
+    "path": "protocol.json",
+    "bytes": 2641,
+    "sha256": "3b0f302978eceb3ba1404f25b3e0ad0f57416f6e6be757f3876604b1588c2fb1"
+  },
+  {
+    "path": "submission_contract.json",
+    "bytes": 655,
+    "sha256": "30b75fe07ab69ff985caa6e4116173ec82dbb344e02543e5566640459140bfa0"
+  },
+  {
+    "path": "task.md",
+    "bytes": 420,
+    "sha256": "fea92e3ae9a4ca39e4887d399d99ed057d56c4b8d12702240282d013609724c6"
+  }
+]

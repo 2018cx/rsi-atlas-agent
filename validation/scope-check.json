@@ -1,0 +1,39 @@
+{
+  "downstream_only": true,
+  "supported_steps": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "agent_stages": [
+    "audit",
+    "evidence_score",
+    "pilot",
+    "pilot_assess",
+    "pilot_review"
+  ],
+  "commands": [
+    "accept",
+    "bind-submission",
+    "demo",
+    "doctor",
+    "evaluate",
+    "export-public",
+    "pack-submission",
+    "package",
+    "schema",
+    "solve",
+    "validate-public",
+    "validate-submission",
+    "validate-task",
+    "verify-release"
+  ],
+  "distribution_archives_checked": [
+    "rsi_atlas_agent-0.2.0-py3-none-any.whl",
+    "rsi_atlas_agent-0.2.0.tar.gz"
+  ],
+  "errors": []
+}

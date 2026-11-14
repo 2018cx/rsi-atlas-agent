@@ -1,0 +1,22 @@
+{
+  "codex_command": [
+    "codex"
+  ],
+  "model": "openai/gpt-6-astra",
+  "base_url": "https://api.commonstack.ai/v1",
+  "api_key_env": "COMMONSTACK_API_KEY",
+  "agent_timeout_seconds": 1200,
+  "max_agent_calls": 80,
+  "max_context_reads": 6,
+  "max_prompt_bytes": 600000,
+  "max_response_bytes": 2000000,
+  "experiment_image": "rsi-atlas-experiment:cpu",
+  "pilot_codex_image": "rsi-atlas-agent:0.162.1",
+  "gpu_device": "0",
+  "max_run_seconds": 172800,
+  "execution_backend": "docker",
+  "release_storage": "directory",
+  "copy_policy": "auto",
+  "max_draft_rounds": 16,
+  "max_draft_bytes": 8388608
+}

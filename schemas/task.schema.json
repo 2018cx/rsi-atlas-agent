@@ -1,0 +1,40 @@
+{
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": "rsi_atlas_task_v1"
+    },
+    "task_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "synthetic": {
+      "type": "boolean"
+    },
+    "task_type": {
+      "const": "generic_research"
+    },
+    "source_note": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "schema",
+    "task_id",
+    "title",
+    "version",
+    "synthetic",
+    "task_type",
+    "source_note"
+  ],
+  "additionalProperties": false
+}

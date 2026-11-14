@@ -1,0 +1,21 @@
+{
+  "synthetic": true,
+  "packages": {
+    "public_demo": {
+      "path": "/private/tmp/rsi-atlas-agent-downstream-v2/validation/demo/packages/question-public-demo.zip",
+      "sha256": "6a6081e1e4e3b50df2ee1f21dd21ab4b3dd46ecded4757b007ea5befa8c3cbf7",
+      "bytes": 3622
+    },
+    "submission_demo": {
+      "path": "/private/tmp/rsi-atlas-agent-downstream-v2/validation/demo/packages/submission-demo.zip",
+      "sha256": "8bf3b3b0f5f43ce0e3803ad72136a28874c456dfc0093ec7bd9dff48ec52499d",
+      "bytes": 1813
+    },
+    "evaluator_only_demo": {
+      "path": "/private/tmp/rsi-atlas-agent-downstream-v2/validation/demo/packages/evaluation-private-demo.zip",
+      "sha256": "0cc610a5b6c320ef451c82626b4104141c614c1975d40651f636a4ff6a8536a7",
+      "bytes": 7358
+    }
+  },
+  "warning": "Private archive contains toy truth. No archive is a frozen scientific release."
+}

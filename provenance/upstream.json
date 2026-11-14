@@ -1,0 +1,324 @@
+{
+  "source_directory": "/Users/xiaojie/Documents/gradient/Paper-chain-pipline",
+  "source_commit": "d17043b8604a1cdaceb7895922246ab5ed63fb96",
+  "project_version": "0.2.0",
+  "policy": "Only downstream execution/review/scoring code is retained. Original source files are never modified. Hash metadata does not carry removed source code.",
+  "files": [
+    {
+      "source": "paperchain/__init__.py",
+      "source_sha256": "20c8e430ededc2143396e553a3c67aac4ec483ef54efdfcb18a31cb162ca0646",
+      "destination": "src/rsi_atlas/core/__init__.py",
+      "destination_sha256": "16017163cd47df9590afda0a0e4efe186b2894e93f20599faa23a102121e0b16",
+      "change": "downstream-only extraction, namespace or scope adjustment"
+    },
+    {
+      "source": "paperchain/agent.py",
+      "source_sha256": "de8cc5c3d80784c63925b7c0a13b5cfa53b70f417d429e2a53d23cced2770cad",
+      "destination": "src/rsi_atlas/core/agent.py",
+      "destination_sha256": "7294fad1a09d8de26acd8b9315d38c82977d8bb3959f866dbaa20a5c94177190",
+      "change": "downstream-only extraction, namespace or scope adjustment"
+    },
+    {
+      "source": "paperchain/agent_capture.py",
+      "source_sha256": "ddbb5fff98643c3dd14fa2077506700a4b25ded0a3bc436ea80c14b7033306be",
+      "destination": "src/rsi_atlas/core/agent_capture.py",
+      "destination_sha256": "ddbb5fff98643c3dd14fa2077506700a4b25ded0a3bc436ea80c14b7033306be",
+      "change": "unchanged shared utility"
+    },
+    {
+      "source": "paperchain/audit_archive.py",
+      "source_sha256": "3a76873ce87b9ec866341e0aa1fcdd19559cf77d5026fdf3f36c6209a16a950a",
+      "destination": "src/rsi_atlas/core/audit_archive.py",
+      "destination_sha256": "4de6d5584fc8f5af87e385ced1569d5d08e0c3a32bb78bbf5087e433124e0eb2",
+      "change": "downstream-only extraction, namespace or scope adjustment"
+    },
+    {
+      "source": "paperchain/bounded_capture.py",
+      "source_sha256": "04e231e002a2084030a6bb9fdedeed28a9cff2a326f0c36c44d8e128e1887c7c",
+      "destination": "src/rsi_atlas/core/bounded_capture.py",
+      "destination_sha256": "04e231e002a2084030a6bb9fdedeed28a9cff2a326f0c36c44d8e128e1887c7c",
+      "change": "unchanged shared utility"
+    },
+    {
+      "source": "paperchain/contracts.py",
+      "source_sha256": "b1ca7c9124381bb8ec16ca814e2a5104db1a2340146e99d43a4cfc5ff018588d",
+      "destination": "src/rsi_atlas/core/contracts.py",
+      "destination_sha256": "53374c82db2dcee86467bcfb215292974aa184cff1d3763408359e9dd59dcbf6",
+      "change": "downstream-only extraction, namespace or scope adjustment"
+    },
+    {
+      "source": "paperchain/drafts.py",
+      "source_sha256": "22f6e0e5490163d3d106a18d8ab072905949393a70712f83e3bdeecea2b762bb",
+      "destination": "src/rsi_atlas/core/drafts.py",
+      "destination_sha256": "89b7c638c32cb7f46ae5fdd8009aa51adef13244d1d017d2070c91722264d85e",
+      "change": "downstream-only extraction, namespace or scope adjustment"
+    },
+    {
+      "source": "paperchain/errors.py",
+      "source_sha256": "29a0b4a3e0c0952cba85c60fb8ec93a86a8c63f715bf8b2573fd978daf9dd35f",
+      "destination": "src/rsi_atlas/core/errors.py",
+      "destination_sha256": "29a0b4a3e0c0952cba85c60fb8ec93a86a8c63f715bf8b2573fd978daf9dd35f",
+      "change": "unchanged shared utility"
+    },
+    {
+      "source": "paperchain/execution.py",
+      "source_sha256": "1fbe91220d6b65f684c5020f8b9d548e782d534ce17d7cd2a6ec1593009c954e",
+      "destination": "src/rsi_atlas/core/execution.py",
+      "destination_sha256": "7a34950ee49f110395e2235ab3b96f5cd9b7ac242fafd98c9ee044ea4c5403c7",
+      "change": "downstream-only extraction, namespace or scope adjustment"
+    },
+    {
+      "source": "paperchain/external_assets.py",
+      "source_sha256": "8c65a9d8e09088e0decea843446c15c57375ade525ed6dc5b71ee9b7e916b7fd",
+      "destination": "src/rsi_atlas/core/external_assets.py",
+      "destination_sha256": "026f1f7417ab743372273b78086d65a75f52741abb4c2a23837f0dca53c5f74c",
+      "change": "downstream-only extraction, namespace or scope adjustment"
+    },
+    {
+      "source": "paperchain/inputs.py",
+      "source_sha256": "7253adfe33387f3713ef1496f96d656fb4b442a59c22f12b38082ee437c6c6cd",
+      "destination": "src/rsi_atlas/core/inputs.py",
+      "destination_sha256": "4d5625df0f89a4a967bed5d82aa47d1baa51afeae931a05cf9b084198dacb78e",
+      "change": "downstream-only extraction, namespace or scope adjustment"
+    },
+    {
+      "source": "paperchain/pipeline.py",
+      "source_sha256": "7ce797f53e481cc6f59f943731299c98feecfa47da990564c1432bcf5e53dc73",
+      "destination": "src/rsi_atlas/core/pipeline.py",
+      "destination_sha256": "1997bd593921d048d9ce4c063c6dc00601410f9e5dd17cebcccc52c255a54ff7",
+      "change": "downstream-only extraction, namespace or scope adjustment"
+    },
+    {
+      "source": "paperchain/scoring.py",
+      "source_sha256": "8476c7c614fdacc395b13446154d389c80379ba0542ae6f7c55011c7968f6558",
+      "destination": "src/rsi_atlas/core/scoring.py",
+      "destination_sha256": "8476c7c614fdacc395b13446154d389c80379ba0542ae6f7c55011c7968f6558",
+      "change": "unchanged shared utility"
+    },
+    {
+      "source": "paperchain/storage.py",
+      "source_sha256": "6e4c858fa02c6cec3565b93fe0a60c4032d103d7836060e1d370d4ecb01d4768",
+      "destination": "src/rsi_atlas/core/storage.py",
+      "destination_sha256": "6e4c858fa02c6cec3565b93fe0a60c4032d103d7836060e1d370d4ecb01d4768",
+      "change": "unchanged shared utility"
+    }
+  ],
+  "original_snapshot": [
+    {
+      "source": "paperchain/__init__.py",
+      "sha256": "20c8e430ededc2143396e553a3c67aac4ec483ef54efdfcb18a31cb162ca0646"
+    },
+    {
+      "source": "paperchain/__main__.py",
+      "sha256": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279"
+    },
+    {
+      "source": "paperchain/agent.py",
+      "sha256": "de8cc5c3d80784c63925b7c0a13b5cfa53b70f417d429e2a53d23cced2770cad"
+    },
+    {
+      "source": "paperchain/agent_capture.py",
+      "sha256": "ddbb5fff98643c3dd14fa2077506700a4b25ded0a3bc436ea80c14b7033306be"
+    },
+    {
+      "source": "paperchain/artifact_archive.py",
+      "sha256": "0a397bdcafaf6470e4f055d7e789d33aa13d286e9f5fdf227d76bafdbc81196e"
+    },
+    {
+      "source": "paperchain/audit_archive.py",
+      "sha256": "3a76873ce87b9ec866341e0aa1fcdd19559cf77d5026fdf3f36c6209a16a950a"
+    },
+    {
+      "source": "paperchain/bounded_capture.py",
+      "sha256": "04e231e002a2084030a6bb9fdedeed28a9cff2a326f0c36c44d8e128e1887c7c"
+    },
+    {
+      "source": "paperchain/cli.py",
+      "sha256": "d435bb8e5376ac0de6caa9850adf6ef7fcf5717cb269195149e235b622c61cd5"
+    },
+    {
+      "source": "paperchain/contracts.py",
+      "sha256": "b1ca7c9124381bb8ec16ca814e2a5104db1a2340146e99d43a4cfc5ff018588d"
+    },
+    {
+      "source": "paperchain/drafts.py",
+      "sha256": "22f6e0e5490163d3d106a18d8ab072905949393a70712f83e3bdeecea2b762bb"
+    },
+    {
+      "source": "paperchain/errors.py",
+      "sha256": "29a0b4a3e0c0952cba85c60fb8ec93a86a8c63f715bf8b2573fd978daf9dd35f"
+    },
+    {
+      "source": "paperchain/execution.py",
+      "sha256": "1fbe91220d6b65f684c5020f8b9d548e782d534ce17d7cd2a6ec1593009c954e"
+    },
+    {
+      "source": "paperchain/external_assets.py",
+      "sha256": "8c65a9d8e09088e0decea843446c15c57375ade525ed6dc5b71ee9b7e916b7fd"
+    },
+    {
+      "source": "paperchain/family.py",
+      "sha256": "bce081f570cfab77e458c5c9bff98eb9944737febb70b45841cf24c8be2a341f"
+    },
+    {
+      "source": "paperchain/family_release.py",
+      "sha256": "c34ee1ddb6d079c0b8d2311d7d086d796bbf5ada036e040c2c7185986c9eab11"
+    },
+    {
+      "source": "paperchain/grouping.py",
+      "sha256": "c78fb6d67f7195f38c45da1a86ebfad24ee3c788669c3df7679697910adcc197"
+    },
+    {
+      "source": "paperchain/inputs.py",
+      "sha256": "7253adfe33387f3713ef1496f96d656fb4b442a59c22f12b38082ee437c6c6cd"
+    },
+    {
+      "source": "paperchain/native.py",
+      "sha256": "4e21261cb068d1f6a5386f0c3dde23100474675ad1e0d3b8c3cc5a247ddc5a34"
+    },
+    {
+      "source": "paperchain/native_agent.py",
+      "sha256": "793a03bd9bf3f4dcc4b21260f57184449be1d719845ae1fea4f3be19600f31fb"
+    },
+    {
+      "source": "paperchain/native_worker.py",
+      "sha256": "357377d53651e49cb28d5c7041bfb78966db5ac3ce49e8f8d4b7f2261d3b60bc"
+    },
+    {
+      "source": "paperchain/pipeline.py",
+      "sha256": "7ce797f53e481cc6f59f943731299c98feecfa47da990564c1432bcf5e53dc73"
+    },
+    {
+      "source": "paperchain/release_storage.py",
+      "sha256": "0503fd9607e8db3932dffba4e6ece9ed1261e1c6fcd0756fd46e7c3e00058387"
+    },
+    {
+      "source": "paperchain/runtime_identity.py",
+      "sha256": "2b3d5707d6d42dbaa3bf28d024a4ebe2bc6b83a59fedda18f0cb602e9dbe792c"
+    },
+    {
+      "source": "paperchain/scoring.py",
+      "sha256": "8476c7c614fdacc395b13446154d389c80379ba0542ae6f7c55011c7968f6558"
+    },
+    {
+      "source": "paperchain/storage.py",
+      "sha256": "6e4c858fa02c6cec3565b93fe0a60c4032d103d7836060e1d370d4ecb01d4768"
+    },
+    {
+      "source": "tests/test_agent_capture.py",
+      "sha256": "7397a2639173d4e561c2b57724dfaf82a3341ebdb0771c83ea5116724e00554a"
+    },
+    {
+      "source": "tests/test_audit_archive.py",
+      "sha256": "f271531c5def345dd2d711be04d7b8ff9f6147b71c7393c2b243e69e981c24b9"
+    },
+    {
+      "source": "tests/test_context_recovery.py",
+      "sha256": "3c6fc53d94f83d75fa32c0c6756cbb00937b78caeadfaacc1967b956d2f6444e"
+    },
+    {
+      "source": "tests/test_external_assets.py",
+      "sha256": "a6425f534ffc14c1b3d169e1971913e27b09f9556f006969ff9a816e9b99124d"
+    },
+    {
+      "source": "tests/test_external_pipeline.py",
+      "sha256": "e1f7538b93d12566c0da07916c2ea0fb2db2084d53be3ff58d82eeb80c61fc52"
+    },
+    {
+      "source": "tests/test_family_execution.py",
+      "sha256": "d8bdf7c1bb685b1367ff416631f00b403696222f26a0216401600409793a35fc"
+    },
+    {
+      "source": "tests/test_family_release.py",
+      "sha256": "89b3600d9ae84e578e8e113e6a4c82a5d1488da6b61b412b85596d5d869c0395"
+    },
+    {
+      "source": "tests/test_implementation_repair.py",
+      "sha256": "ea2e22deb00c8b5d3ba18630af0413154faba63a0bf36f2f63a833bfe52f6ff2"
+    },
+    {
+      "source": "tests/test_incremental_implementation.py",
+      "sha256": "61600ac52c59a2d3057c8c459bd13606a5638f9d073c39d11dda5cd6f00596ed"
+    },
+    {
+      "source": "tests/test_incremental_pilot.py",
+      "sha256": "7e43b78e17728747b183373713fda461895490f612730a9719e245cfa4291a6a"
+    },
+    {
+      "source": "tests/test_large_assets.py",
+      "sha256": "1b542387458775b64bb10851416a1d3b49f2b62afb0380041ac9da8e2812be88"
+    },
+    {
+      "source": "tests/test_native_cancellation.py",
+      "sha256": "8c5f3fe7946f14ac37fb27efeb2539c80b1bca482db45fc5c4b44d6a2b535d28"
+    },
+    {
+      "source": "tests/test_native_configuration.py",
+      "sha256": "a0741af5f71384cb538c69d3c13f1a348e6e6483c03a58569da4999aa1039a61"
+    },
+    {
+      "source": "tests/test_owned_entrypoint.py",
+      "sha256": "081b26bda91e96527c86977349c0a31a4f7fd450f9022b03d7cf9410b4ac556e"
+    },
+    {
+      "source": "tests/test_pipeline.py",
+      "sha256": "23bae66e6d921237f423623fb2c63dd6cd48c67e183f4854ad5d76355ca88416"
+    },
+    {
+      "source": "tests/test_release_storage.py",
+      "sha256": "e9440fb7ee2f8849086ba6edc2f0844f8b656eef7e5913ff2efb0119c887aafd"
+    },
+    {
+      "source": "tests/test_required_cow.py",
+      "sha256": "e6f1e12f8f8228ab8353757550d62b9d53b6c8815449bb24317f1b876c46afca"
+    },
+    {
+      "source": "tests/test_runtime.py",
+      "sha256": "abc6b2f41178706b431949b16fe478ee6ea7a1dabba8d8505d2d0391a370261f"
+    },
+    {
+      "source": "tests/test_runtime_identity.py",
+      "sha256": "ff28918e9b6f6083e7acd31f08ecb6cf7b6885c95ee06508fb3b184afc4466fc"
+    },
+    {
+      "source": "tests/test_visibility.py",
+      "sha256": "26ad7fc17f09f5eb2ae3c92c7e9f242160937c5dda67b43f68c826e247ffdd5b"
+    },
+    {
+      "source": "examples/chain.template.json",
+      "sha256": "104635d4111aeae3072e5d44fd690559cd3ff550c6732d1a441c2d2aa55032e1"
+    },
+    {
+      "source": "examples/config.json",
+      "sha256": "812627fb3948c47ff92039c2375408f6c6a8c68abdae0c2ba88a3b88b079d0a1"
+    },
+    {
+      "source": "examples/pages.template.json",
+      "sha256": "0268309c1abda3a40518f10a969b9b9ff9589ce66593428deb3568ddc4b94113"
+    },
+    {
+      "source": "containers/Dockerfile.codex",
+      "sha256": "88e84b1de21be0dfafaeed23996d562d584773a652ff62cdab61bb7349dcb50c"
+    },
+    {
+      "source": "containers/Dockerfile.example",
+      "sha256": "651f995f224149a973c50ff355072085793fe44277970c080da334f793831c68"
+    },
+    {
+      "source": "deployment/isolation/cli_sandbox.py",
+      "sha256": "04ba7e8ec6349fa06ded312c073b3e0ecb8d3cd2d57d85f5c7decd1fc7628cb0"
+    },
+    {
+      "source": "deployment/isolation/resource_watchdog.py",
+      "sha256": "0881c087d158528a2d0d6c4318c298850a68708676e0386fd706a4e1de5ca9b6"
+    },
+    {
+      "source": "deployment/isolation/sandbox_exec.py",
+      "sha256": "ed44633c31cb103a6e2a23698d1551311912db913cf2d68c00e2a0afc7ff406b"
+    },
+    {
+      "source": "deployment/isolation/worker_sandbox.py",
+      "sha256": "81466216e1c531261eac1018fccda7adc927288f7f8004e649dd874f6b9157d9"
+    }
+  ]
+}

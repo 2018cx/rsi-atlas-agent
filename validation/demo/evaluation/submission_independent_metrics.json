@@ -1,0 +1,14 @@
+{
+  "valid": true,
+  "reason": "Toy accuracy independently recomputed; not scientific acceptance",
+  "records": [
+    {
+      "seed": 11,
+      "value": 75.0
+    },
+    {
+      "seed": 29,
+      "value": 75.0
+    }
+  ]
+}

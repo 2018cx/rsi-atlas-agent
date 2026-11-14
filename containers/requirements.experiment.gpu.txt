@@ -1,0 +1,4 @@
+# Illustrative dependencies only. Replace with the actual paper's verified environment.
+numpy==1.26.4
+transformers==4.37.2
+safetensors==0.4.2

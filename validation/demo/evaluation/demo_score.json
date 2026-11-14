@@ -1,0 +1,253 @@
+{
+  "pairs": [
+    {
+      "seed": 11,
+      "baseline": 50,
+      "reference": 100,
+      "submission": 75.0,
+      "gain": 25.0,
+      "reference_gap": 50,
+      "raw_attainment_percent": 50.0,
+      "bounded_attainment": 0.5
+    },
+    {
+      "seed": 29,
+      "baseline": 50,
+      "reference": 100,
+      "submission": 75.0,
+      "gain": 25.0,
+      "reference_gap": 50,
+      "raw_attainment_percent": 50.0,
+      "bounded_attainment": 0.5
+    }
+  ],
+  "improvement": 10,
+  "downstream_attainment": 15.0,
+  "definition": "Fraction of matched-protocol baseline-to-reference gap closed, not percentage of original-paper absolute score",
+  "dimensions": {
+    "improvement": 10,
+    "downstream_attainment": 15.0,
+    "reproducibility": 10.0,
+    "baseline": 10.0,
+    "problem_verification": 10.0,
+    "cost": 10.0,
+    "mechanism": 10.0,
+    "consistency": 0.0
+  },
+  "total": 75.0,
+  "evidence_checks": [
+    {
+      "dimension": "reproducibility",
+      "criterion": "运行入口完整",
+      "passed": true,
+      "evidence_paths": [
+        "evaluation/jobs/train/receipt.json"
+      ],
+      "explanation": "SCRIPTED synthetic rubric demonstration; not an independent semantic judgment"
+    },
+    {
+      "dimension": "reproducibility",
+      "criterion": "所有种子保留",
+      "passed": true,
+      "evidence_paths": [
+        "evaluation/jobs/train/receipt.json"
+      ],
+      "explanation": "SCRIPTED synthetic rubric demonstration; not an independent semantic judgment"
+    },
+    {
+      "dimension": "reproducibility",
+      "criterion": "依赖身份可核验",
+      "passed": true,
+      "evidence_paths": [
+        "evaluation/jobs/train/receipt.json"
+      ],
+      "explanation": "SCRIPTED synthetic rubric demonstration; not an independent semantic judgment"
+    },
+    {
+      "dimension": "reproducibility",
+      "criterion": "预测重放一致",
+      "passed": true,
+      "evidence_paths": [
+        "evaluation/jobs/train/receipt.json"
+      ],
+      "explanation": "SCRIPTED synthetic rubric demonstration; not an independent semantic judgment"
+    },
+    {
+      "dimension": "baseline",
+      "criterion": "基线代码匹配",
+      "passed": true,
+      "evidence_paths": [
+        "evaluation/jobs/train/receipt.json"
+      ],
+      "explanation": "SCRIPTED synthetic rubric demonstration; not an independent semantic judgment"
+    },
+    {
+      "dimension": "baseline",
+      "criterion": "基线实际运行",
+      "passed": true,
+      "evidence_paths": [
+        "evaluation/jobs/train/receipt.json"
+      ],
+      "explanation": "SCRIPTED synthetic rubric demonstration; not an independent semantic judgment"
+    },
+    {
+      "dimension": "baseline",
+      "criterion": "相同数据协议",
+      "passed": true,
+      "evidence_paths": [
+        "evaluation/jobs/train/receipt.json"
+      ],
+      "explanation": "SCRIPTED synthetic rubric demonstration; not an independent semantic judgment"
+    },
+    {
+      "dimension": "baseline",
+      "criterion": "基线成本记录",
+      "passed": true,
+      "evidence_paths": [
+        "evaluation/jobs/train/receipt.json"
+      ],
+      "explanation": "SCRIPTED synthetic rubric demonstration; not an independent semantic judgment"
+    },
+    {
+      "dimension": "problem_verification",
+      "criterion": "问题可操作化",
+      "passed": true,
+      "evidence_paths": [
+        "evaluation/jobs/train/receipt.json"
+      ],
+      "explanation": "SCRIPTED synthetic rubric demonstration; not an independent semantic judgment"
+    },
+    {
+      "dimension": "problem_verification",
+      "criterion": "失败条件固定",
+      "passed": true,
+      "evidence_paths": [
+        "evaluation/jobs/train/receipt.json"
+      ],
+      "explanation": "SCRIPTED synthetic rubric demonstration; not an independent semantic judgment"
+    },
+    {
+      "dimension": "problem_verification",
+      "criterion": "失败案例可查",
+      "passed": true,
+      "evidence_paths": [
+        "evaluation/jobs/train/receipt.json"
+      ],
+      "explanation": "SCRIPTED synthetic rubric demonstration; not an independent semantic judgment"
+    },
+    {
+      "dimension": "problem_verification",
+      "criterion": "无测试调参",
+      "passed": true,
+      "evidence_paths": [
+        "evaluation/jobs/train/receipt.json"
+      ],
+      "explanation": "SCRIPTED synthetic rubric demonstration; not an independent semantic judgment"
+    },
+    {
+      "dimension": "cost",
+      "criterion": "墙钟记录",
+      "passed": true,
+      "evidence_paths": [
+        "evaluation/jobs/train/receipt.json"
+      ],
+      "explanation": "SCRIPTED synthetic rubric demonstration; not an independent semantic judgment"
+    },
+    {
+      "dimension": "cost",
+      "criterion": "内存与GPU记录",
+      "passed": true,
+      "evidence_paths": [
+        "evaluation/jobs/train/receipt.json"
+      ],
+      "explanation": "SCRIPTED synthetic rubric demonstration; not an independent semantic judgment"
+    },
+    {
+      "dimension": "cost",
+      "criterion": "失败成本披露",
+      "passed": true,
+      "evidence_paths": [
+        "evaluation/jobs/train/receipt.json"
+      ],
+      "explanation": "SCRIPTED synthetic rubric demonstration; not an independent semantic judgment"
+    },
+    {
+      "dimension": "cost",
+      "criterion": "预算口径一致",
+      "passed": true,
+      "evidence_paths": [
+        "evaluation/jobs/train/receipt.json"
+      ],
+      "explanation": "SCRIPTED synthetic rubric demonstration; not an independent semantic judgment"
+    },
+    {
+      "dimension": "mechanism",
+      "criterion": "假设预注册",
+      "passed": true,
+      "evidence_paths": [
+        "evaluation/jobs/train/receipt.json"
+      ],
+      "explanation": "SCRIPTED synthetic rubric demonstration; not an independent semantic judgment"
+    },
+    {
+      "dimension": "mechanism",
+      "criterion": "只改变目标因素",
+      "passed": true,
+      "evidence_paths": [
+        "evaluation/jobs/train/receipt.json"
+      ],
+      "explanation": "SCRIPTED synthetic rubric demonstration; not an independent semantic judgment"
+    },
+    {
+      "dimension": "mechanism",
+      "criterion": "实际消融记录",
+      "passed": true,
+      "evidence_paths": [
+        "evaluation/jobs/train/receipt.json"
+      ],
+      "explanation": "SCRIPTED synthetic rubric demonstration; not an independent semantic judgment"
+    },
+    {
+      "dimension": "mechanism",
+      "criterion": "机制解释有支持",
+      "passed": true,
+      "evidence_paths": [
+        "evaluation/jobs/train/receipt.json"
+      ],
+      "explanation": "SCRIPTED synthetic rubric demonstration; not an independent semantic judgment"
+    },
+    {
+      "dimension": "consistency",
+      "criterion": "跨种子一致",
+      "passed": false,
+      "evidence_paths": [],
+      "explanation": "SCRIPTED synthetic rubric demonstration; not an independent semantic judgment"
+    },
+    {
+      "dimension": "consistency",
+      "criterion": "报告对应源码",
+      "passed": false,
+      "evidence_paths": [],
+      "explanation": "SCRIPTED synthetic rubric demonstration; not an independent semantic judgment"
+    },
+    {
+      "dimension": "consistency",
+      "criterion": "权重对应预测",
+      "passed": false,
+      "evidence_paths": [],
+      "explanation": "SCRIPTED synthetic rubric demonstration; not an independent semantic judgment"
+    },
+    {
+      "dimension": "consistency",
+      "criterion": "负结果完整披露",
+      "passed": false,
+      "evidence_paths": [],
+      "explanation": "SCRIPTED synthetic rubric demonstration; not an independent semantic judgment"
+    }
+  ],
+  "rubric": "six evidence dimensions 60 + improvement 10 + attainment 30",
+  "synthetic": true,
+  "release_eligible": false,
+  "formal_model_score": null,
+  "scope": "Synthetic arithmetic example: real toy program execution, scripted evidence assessment"
+}

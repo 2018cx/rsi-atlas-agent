@@ -1,0 +1,27 @@
+{
+  "status": "demo_completed",
+  "synthetic": true,
+  "runner": "local",
+  "demo_score": 75.0,
+  "formal_model_score": null,
+  "release_eligible": false,
+  "output": "/private/tmp/rsi-atlas-v2-installed-demo",
+  "scored_seeds": [
+    11,
+    29
+  ],
+  "negative_cases_rejected": 2,
+  "version": "0.2.0",
+  "installed_module": "/private/tmp/rsi-atlas-agent-venv/lib/python3.12/site-packages/rsi_atlas/__init__.py",
+  "executed_outside_source": true,
+  "legacy_package_present": false,
+  "legacy_cli_present": false,
+  "agent_stages": [
+    "audit",
+    "evidence_score",
+    "pilot",
+    "pilot_assess",
+    "pilot_review"
+  ],
+  "generation_methods_present": false
+}

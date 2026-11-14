@@ -1,0 +1,11 @@
+include README.md VALIDATION.md requirements*.txt
+recursive-include docs *.md
+recursive-include provenance *.json *.md
+recursive-include schemas *.json
+recursive-include examples *.json *.md
+recursive-include containers Dockerfile.* *.txt
+recursive-include scripts *.py
+recursive-include tests *.py
+recursive-include src/rsi_atlas/core/prompts *.md
+recursive-include src/rsi_atlas/resources *.py *.json *.md
+global-exclude __pycache__ *.py[cod]

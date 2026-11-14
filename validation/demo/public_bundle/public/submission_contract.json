@@ -1,0 +1,27 @@
+{
+  "schema": "toy_submission_contract_v1",
+  "required_files": [
+    "train.py",
+    "predict.py",
+    "README.md",
+    "report.md",
+    "submission_identity.json"
+  ],
+  "prediction_file": "predictions.json",
+  "prediction_shape": {
+    "records": [
+      {
+        "seed": 11,
+        "sample_id": "test-0",
+        "prediction": 0
+      }
+    ]
+  },
+  "rules": [
+    "exactly one binary integer prediction per registered seed and sample",
+    "no extra keys, duplicates, missing samples or self-reported score"
+  ],
+  "training_output": "model.json; validation.json",
+  "runtime": "Python standard library only; CPU; no network",
+  "synthetic": true
+}

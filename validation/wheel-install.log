@@ -1,0 +1,8 @@
+WARNING: The directory '/Users/xiaojie/Library/Caches/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Processing ./rsi-atlas-agent-downstream-v2/dist/rsi_atlas_agent-0.2.0-py3-none-any.whl
+Installing collected packages: rsi-atlas-agent
+  Attempting uninstall: rsi-atlas-agent
+    Found existing installation: rsi-atlas-agent 0.1.0
+    Uninstalling rsi-atlas-agent-0.1.0:
+      Successfully uninstalled rsi-atlas-agent-0.1.0
+Successfully installed rsi-atlas-agent-0.2.0

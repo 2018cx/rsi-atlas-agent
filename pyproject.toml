@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rsi-atlas-agent"
+version = "0.2.0"
+description = "Audited research task acceptance, independent solving and evaluation"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["jsonschema>=4.18,<5"]
+
+[project.scripts]
+rsi-atlas = "rsi_atlas.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["rsi_atlas*"]
+
+[tool.setuptools.package-data]
+"rsi_atlas.core" = ["prompts/*.md"]
+rsi_atlas = ["resources/**/*"]

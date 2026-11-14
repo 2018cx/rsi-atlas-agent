@@ -1,0 +1,44 @@
+{
+  "samples": [
+    {
+      "sample_id": "train-0",
+      "x": -4,
+      "label": 0
+    },
+    {
+      "sample_id": "train-1",
+      "x": -3,
+      "label": 0
+    },
+    {
+      "sample_id": "train-2",
+      "x": -2,
+      "label": 0
+    },
+    {
+      "sample_id": "train-3",
+      "x": -1,
+      "label": 0
+    },
+    {
+      "sample_id": "train-4",
+      "x": 3,
+      "label": 1
+    },
+    {
+      "sample_id": "train-5",
+      "x": 4,
+      "label": 1
+    },
+    {
+      "sample_id": "train-6",
+      "x": 5,
+      "label": 1
+    },
+    {
+      "sample_id": "train-7",
+      "x": 6,
+      "label": 1
+    }
+  ]
+}

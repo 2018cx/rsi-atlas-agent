@@ -1,0 +1,343 @@
+{
+  "type": "object",
+  "properties": {
+    "mode": {
+      "type": "string",
+      "const": "research"
+    },
+    "public_asset_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "seeds": {
+      "type": "array",
+      "items": {
+        "type": "integer"
+      },
+      "minItems": 2,
+      "uniqueItems": true
+    },
+    "metric_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "direction": {
+      "type": "string",
+      "enum": [
+        "minimize",
+        "maximize"
+      ]
+    },
+    "minimum_reference_gain": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "replay_tolerance": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "data_definition": {
+      "type": "string",
+      "minLength": 1
+    },
+    "split_definition": {
+      "type": "string",
+      "minLength": 1
+    },
+    "test_history": {
+      "type": "string",
+      "minLength": 1
+    },
+    "baseline_identity": {
+      "type": "string",
+      "minLength": 1
+    },
+    "training_rules": {
+      "type": "string",
+      "minLength": 1
+    },
+    "paper_protocol_differences": {
+      "type": "string",
+      "minLength": 1
+    },
+    "cost_measurement": {
+      "type": "string",
+      "minLength": 1
+    },
+    "allowed_information": {
+      "type": "string",
+      "minLength": 1
+    },
+    "submission_interface": {
+      "type": "string",
+      "const": "train.py + predict.py -> predictions.json"
+    },
+    "reference_budget": {
+      "type": "object",
+      "properties": {
+        "seconds": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "memory_mb": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "cpus": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "gpu": {
+          "type": "boolean"
+        },
+        "output_mb": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_files": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "seconds",
+        "memory_mb",
+        "cpus",
+        "gpu",
+        "output_mb",
+        "max_files"
+      ],
+      "additionalProperties": false
+    },
+    "train_budget": {
+      "type": "object",
+      "properties": {
+        "seconds": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "memory_mb": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "cpus": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "gpu": {
+          "type": "boolean"
+        },
+        "output_mb": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_files": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "seconds",
+        "memory_mb",
+        "cpus",
+        "gpu",
+        "output_mb",
+        "max_files"
+      ],
+      "additionalProperties": false
+    },
+    "predict_budget": {
+      "type": "object",
+      "properties": {
+        "seconds": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "memory_mb": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "cpus": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "gpu": {
+          "type": "boolean"
+        },
+        "output_mb": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_files": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "seconds",
+        "memory_mb",
+        "cpus",
+        "gpu",
+        "output_mb",
+        "max_files"
+      ],
+      "additionalProperties": false
+    },
+    "evaluation_budget": {
+      "type": "object",
+      "properties": {
+        "seconds": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "memory_mb": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "cpus": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "gpu": {
+          "type": "boolean"
+        },
+        "output_mb": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_files": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "seconds",
+        "memory_mb",
+        "cpus",
+        "gpu",
+        "output_mb",
+        "max_files"
+      ],
+      "additionalProperties": false
+    },
+    "maximum_experiments": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "scientific_acceptance": {
+      "type": "string",
+      "minLength": 1
+    },
+    "mechanism_tests": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "evidence_rubric": {
+      "type": "object",
+      "properties": {
+        "reproducibility": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 4,
+          "maxItems": 4,
+          "uniqueItems": true
+        },
+        "baseline": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 4,
+          "maxItems": 4,
+          "uniqueItems": true
+        },
+        "problem_verification": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 4,
+          "maxItems": 4,
+          "uniqueItems": true
+        },
+        "cost": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 4,
+          "maxItems": 4,
+          "uniqueItems": true
+        },
+        "mechanism": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 4,
+          "maxItems": 4,
+          "uniqueItems": true
+        },
+        "consistency": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 4,
+          "maxItems": 4,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "reproducibility",
+        "baseline",
+        "problem_verification",
+        "cost",
+        "mechanism",
+        "consistency"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "mode",
+    "public_asset_ids",
+    "seeds",
+    "metric_name",
+    "direction",
+    "minimum_reference_gain",
+    "replay_tolerance",
+    "data_definition",
+    "split_definition",
+    "test_history",
+    "baseline_identity",
+    "training_rules",
+    "paper_protocol_differences",
+    "cost_measurement",
+    "allowed_information",
+    "submission_interface",
+    "reference_budget",
+    "train_budget",
+    "predict_budget",
+    "evaluation_budget",
+    "maximum_experiments",
+    "scientific_acceptance",
+    "mechanism_tests",
+    "evidence_rubric"
+  ],
+  "additionalProperties": false
+}

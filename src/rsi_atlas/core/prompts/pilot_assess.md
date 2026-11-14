@@ -1,0 +1,1 @@
+Read actual public feedback files and preregistered selection rules. Decide iterate or finalize with an already completed selected_attempt. Cite actual validation_evidence paths relative to public pilot materials. Never use hidden metrics or private reference data. Exhausted budget does not justify inventing completion; explain failures honestly.

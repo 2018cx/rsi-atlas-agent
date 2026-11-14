@@ -1,0 +1,12 @@
+{
+  "forged_score": {
+    "valid": false,
+    "reason": "Expected records only; self-reported scores are not accepted",
+    "records": []
+  },
+  "missing_seed": {
+    "valid": false,
+    "reason": "Every sample and registered seed must occur exactly once",
+    "records": []
+  }
+}

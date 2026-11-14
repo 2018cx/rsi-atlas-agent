@@ -1,0 +1,20 @@
+{
+  "python_supported": true,
+  "python": "3.12.13",
+  "version": "0.2.0",
+  "prompts_complete": true,
+  "formal_host_supported": false,
+  "docker_cli": true,
+  "docker_daemon": false,
+  "api_call_performed": false,
+  "gpu_test_performed": false,
+  "provider_key_present": false,
+  "host_codex_present": true,
+  "images": {
+    "experiment_image": null,
+    "pilot_codex_image": null
+  },
+  "ready_for_demo_local": true,
+  "formal_prerequisites_present": false,
+  "note": "Presence checks only; provider compatibility, real task validity and GPU are not tested."
+}

@@ -1,0 +1,361 @@
+* Getting build dependencies for sdist...
+running egg_info
+creating src/rsi_atlas_agent.egg-info
+writing src/rsi_atlas_agent.egg-info/PKG-INFO
+writing dependency_links to src/rsi_atlas_agent.egg-info/dependency_links.txt
+writing entry points to src/rsi_atlas_agent.egg-info/entry_points.txt
+writing requirements to src/rsi_atlas_agent.egg-info/requires.txt
+writing top-level names to src/rsi_atlas_agent.egg-info/top_level.txt
+writing manifest file 'src/rsi_atlas_agent.egg-info/SOURCES.txt'
+reading manifest file 'src/rsi_atlas_agent.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no previously-included files matching '__pycache__' found anywhere in distribution
+warning: no previously-included files matching '*.py[cod]' found anywhere in distribution
+writing manifest file 'src/rsi_atlas_agent.egg-info/SOURCES.txt'
+* Building sdist...
+running sdist
+running egg_info
+writing src/rsi_atlas_agent.egg-info/PKG-INFO
+writing dependency_links to src/rsi_atlas_agent.egg-info/dependency_links.txt
+writing entry points to src/rsi_atlas_agent.egg-info/entry_points.txt
+writing requirements to src/rsi_atlas_agent.egg-info/requires.txt
+writing top-level names to src/rsi_atlas_agent.egg-info/top_level.txt
+reading manifest file 'src/rsi_atlas_agent.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no previously-included files matching '__pycache__' found anywhere in distribution
+warning: no previously-included files matching '*.py[cod]' found anywhere in distribution
+writing manifest file 'src/rsi_atlas_agent.egg-info/SOURCES.txt'
+running check
+creating rsi_atlas_agent-0.2.0
+creating rsi_atlas_agent-0.2.0/containers
+creating rsi_atlas_agent-0.2.0/docs
+creating rsi_atlas_agent-0.2.0/examples
+creating rsi_atlas_agent-0.2.0/examples/templates
+creating rsi_atlas_agent-0.2.0/provenance
+creating rsi_atlas_agent-0.2.0/schemas
+creating rsi_atlas_agent-0.2.0/scripts
+creating rsi_atlas_agent-0.2.0/src/rsi_atlas
+creating rsi_atlas_agent-0.2.0/src/rsi_atlas/core
+creating rsi_atlas_agent-0.2.0/src/rsi_atlas/core/prompts
+creating rsi_atlas_agent-0.2.0/src/rsi_atlas/resources/demo/submission
+creating rsi_atlas_agent-0.2.0/src/rsi_atlas/resources/demo/task
+creating rsi_atlas_agent-0.2.0/src/rsi_atlas/resources/demo/task/audit
+creating rsi_atlas_agent-0.2.0/src/rsi_atlas/resources/demo/task/private
+creating rsi_atlas_agent-0.2.0/src/rsi_atlas/resources/demo/task/private/evaluation_inputs
+creating rsi_atlas_agent-0.2.0/src/rsi_atlas/resources/demo/task/private/evaluator
+creating rsi_atlas_agent-0.2.0/src/rsi_atlas/resources/demo/task/private/truth
+creating rsi_atlas_agent-0.2.0/src/rsi_atlas/resources/demo/task/public
+creating rsi_atlas_agent-0.2.0/src/rsi_atlas/resources/demo/task/public/assets
+creating rsi_atlas_agent-0.2.0/src/rsi_atlas_agent.egg-info
+creating rsi_atlas_agent-0.2.0/tests
+copying files to rsi_atlas_agent-0.2.0...
+copying MANIFEST.in -> rsi_atlas_agent-0.2.0
+copying README.md -> rsi_atlas_agent-0.2.0
+copying VALIDATION.md -> rsi_atlas_agent-0.2.0
+copying pyproject.toml -> rsi_atlas_agent-0.2.0
+copying requirements-build.lock.txt -> rsi_atlas_agent-0.2.0
+copying requirements.lock.txt -> rsi_atlas_agent-0.2.0
+copying containers/Dockerfile.agent -> rsi_atlas_agent-0.2.0/containers
+copying containers/Dockerfile.experiment.cpu -> rsi_atlas_agent-0.2.0/containers
+copying containers/Dockerfile.experiment.gpu -> rsi_atlas_agent-0.2.0/containers
+copying containers/requirements.experiment.gpu.txt -> rsi_atlas_agent-0.2.0/containers
+copying docs/DATA_CONTRACTS.md -> rsi_atlas_agent-0.2.0/docs
+copying docs/DELIVERABLES.md -> rsi_atlas_agent-0.2.0/docs
+copying docs/DOCKER.md -> rsi_atlas_agent-0.2.0/docs
+copying docs/EVALUATION.md -> rsi_atlas_agent-0.2.0/docs
+copying docs/MIGRATION.md -> rsi_atlas_agent-0.2.0/docs
+copying docs/SCOPE.md -> rsi_atlas_agent-0.2.0/docs
+copying docs/WORKFLOW.md -> rsi_atlas_agent-0.2.0/docs
+copying examples/config.docker.cpu.json -> rsi_atlas_agent-0.2.0/examples
+copying examples/config.docker.gpu.json -> rsi_atlas_agent-0.2.0/examples
+copying examples/templates/calibration.example.json -> rsi_atlas_agent-0.2.0/examples/templates
+copying examples/templates/evidence.example.json -> rsi_atlas_agent-0.2.0/examples/templates
+copying examples/templates/submission-report.md -> rsi_atlas_agent-0.2.0/examples/templates
+copying provenance/PROMPTS.md -> rsi_atlas_agent-0.2.0/provenance
+copying provenance/upstream.json -> rsi_atlas_agent-0.2.0/provenance
+copying schemas/audit.schema.json -> rsi_atlas_agent-0.2.0/schemas
+copying schemas/config.schema.json -> rsi_atlas_agent-0.2.0/schemas
+copying schemas/evidence_score.schema.json -> rsi_atlas_agent-0.2.0/schemas
+copying schemas/metrics.schema.json -> rsi_atlas_agent-0.2.0/schemas
+copying schemas/pilot.schema.json -> rsi_atlas_agent-0.2.0/schemas
+copying schemas/pilot_assess.schema.json -> rsi_atlas_agent-0.2.0/schemas
+copying schemas/pilot_review.schema.json -> rsi_atlas_agent-0.2.0/schemas
+copying schemas/protocol.schema.json -> rsi_atlas_agent-0.2.0/schemas
+copying schemas/public-identity.schema.json -> rsi_atlas_agent-0.2.0/schemas
+copying schemas/submission-identity.schema.json -> rsi_atlas_agent-0.2.0/schemas
+copying schemas/task.schema.json -> rsi_atlas_agent-0.2.0/schemas
+copying scripts/record_image_identity.py -> rsi_atlas_agent-0.2.0/scripts
+copying scripts/register_external_data.py -> rsi_atlas_agent-0.2.0/scripts
+copying scripts/run_tests.py -> rsi_atlas_agent-0.2.0/scripts
+copying scripts/verify_scope.py -> rsi_atlas_agent-0.2.0/scripts
+copying scripts/verify_upstream.py -> rsi_atlas_agent-0.2.0/scripts
+copying src/rsi_atlas/__init__.py -> rsi_atlas_agent-0.2.0/src/rsi_atlas
+copying src/rsi_atlas/__main__.py -> rsi_atlas_agent-0.2.0/src/rsi_atlas
+copying src/rsi_atlas/cli.py -> rsi_atlas_agent-0.2.0/src/rsi_atlas
+copying src/rsi_atlas/contracts.py -> rsi_atlas_agent-0.2.0/src/rsi_atlas
+copying src/rsi_atlas/demo.py -> rsi_atlas_agent-0.2.0/src/rsi_atlas
+copying src/rsi_atlas/packages.py -> rsi_atlas_agent-0.2.0/src/rsi_atlas
+copying src/rsi_atlas/workflow.py -> rsi_atlas_agent-0.2.0/src/rsi_atlas
+copying src/rsi_atlas/core/__init__.py -> rsi_atlas_agent-0.2.0/src/rsi_atlas/core
+copying src/rsi_atlas/core/agent.py -> rsi_atlas_agent-0.2.0/src/rsi_atlas/core
+copying src/rsi_atlas/core/agent_capture.py -> rsi_atlas_agent-0.2.0/src/rsi_atlas/core
+copying src/rsi_atlas/core/audit_archive.py -> rsi_atlas_agent-0.2.0/src/rsi_atlas/core
+copying src/rsi_atlas/core/bounded_capture.py -> rsi_atlas_agent-0.2.0/src/rsi_atlas/core
+copying src/rsi_atlas/core/contracts.py -> rsi_atlas_agent-0.2.0/src/rsi_atlas/core
+copying src/rsi_atlas/core/drafts.py -> rsi_atlas_agent-0.2.0/src/rsi_atlas/core
+copying src/rsi_atlas/core/errors.py -> rsi_atlas_agent-0.2.0/src/rsi_atlas/core
+copying src/rsi_atlas/core/execution.py -> rsi_atlas_agent-0.2.0/src/rsi_atlas/core
+copying src/rsi_atlas/core/external_assets.py -> rsi_atlas_agent-0.2.0/src/rsi_atlas/core
+copying src/rsi_atlas/core/inputs.py -> rsi_atlas_agent-0.2.0/src/rsi_atlas/core
+copying src/rsi_atlas/core/pipeline.py -> rsi_atlas_agent-0.2.0/src/rsi_atlas/core
+copying src/rsi_atlas/core/scoring.py -> rsi_atlas_agent-0.2.0/src/rsi_atlas/core
+copying src/rsi_atlas/core/storage.py -> rsi_atlas_agent-0.2.0/src/rsi_atlas/core
+copying src/rsi_atlas/core/prompts/audit.md -> rsi_atlas_agent-0.2.0/src/rsi_atlas/core/prompts
+copying src/rsi_atlas/core/prompts/common.md -> rsi_atlas_agent-0.2.0/src/rsi_atlas/core/prompts
+copying src/rsi_atlas/core/prompts/evidence_score.md -> rsi_atlas_agent-0.2.0/src/rsi_atlas/core/prompts
+copying src/rsi_atlas/core/prompts/pilot.md -> rsi_atlas_agent-0.2.0/src/rsi_atlas/core/prompts
+copying src/rsi_atlas/core/prompts/pilot_assess.md -> rsi_atlas_agent-0.2.0/src/rsi_atlas/core/prompts
+copying src/rsi_atlas/core/prompts/pilot_review.md -> rsi_atlas_agent-0.2.0/src/rsi_atlas/core/prompts
+copying src/rsi_atlas/resources/demo/submission/README.md -> rsi_atlas_agent-0.2.0/src/rsi_atlas/resources/demo/submission
+copying src/rsi_atlas/resources/demo/submission/predict.py -> rsi_atlas_agent-0.2.0/src/rsi_atlas/resources/demo/submission
+copying src/rsi_atlas/resources/demo/submission/report.md -> rsi_atlas_agent-0.2.0/src/rsi_atlas/resources/demo/submission
+copying src/rsi_atlas/resources/demo/submission/train.py -> rsi_atlas_agent-0.2.0/src/rsi_atlas/resources/demo/submission
+copying src/rsi_atlas/resources/demo/task/task.json -> rsi_atlas_agent-0.2.0/src/rsi_atlas/resources/demo/task
+copying src/rsi_atlas/resources/demo/task/audit/calibration.json -> rsi_atlas_agent-0.2.0/src/rsi_atlas/resources/demo/task/audit
+copying src/rsi_atlas/resources/demo/task/audit/evidence.json -> rsi_atlas_agent-0.2.0/src/rsi_atlas/resources/demo/task/audit
+copying src/rsi_atlas/resources/demo/task/audit/grouping.json -> rsi_atlas_agent-0.2.0/src/rsi_atlas/resources/demo/task/audit
+copying src/rsi_atlas/resources/demo/task/private/experiment_image_identity.json -> rsi_atlas_agent-0.2.0/src/rsi_atlas/resources/demo/task/private
+copying src/rsi_atlas/resources/demo/task/private/protocol.json -> rsi_atlas_agent-0.2.0/src/rsi_atlas/resources/demo/task/private
+copying src/rsi_atlas/resources/demo/task/private/reference_metrics.json -> rsi_atlas_agent-0.2.0/src/rsi_atlas/resources/demo/task/private
+copying src/rsi_atlas/resources/demo/task/private/evaluation_inputs/inputs.json -> rsi_atlas_agent-0.2.0/src/rsi_atlas/resources/demo/task/private/evaluation_inputs
+copying src/rsi_atlas/resources/demo/task/private/evaluator/evaluate.py -> rsi_atlas_agent-0.2.0/src/rsi_atlas/resources/demo/task/private/evaluator
+copying src/rsi_atlas/resources/demo/task/private/truth/labels.json -> rsi_atlas_agent-0.2.0/src/rsi_atlas/resources/demo/task/private/truth
+copying src/rsi_atlas/resources/demo/task/public/protocol.json -> rsi_atlas_agent-0.2.0/src/rsi_atlas/resources/demo/task/public
+copying src/rsi_atlas/resources/demo/task/public/submission_contract.json -> rsi_atlas_agent-0.2.0/src/rsi_atlas/resources/demo/task/public
+copying src/rsi_atlas/resources/demo/task/public/task.md -> rsi_atlas_agent-0.2.0/src/rsi_atlas/resources/demo/task/public
+copying src/rsi_atlas/resources/demo/task/public/assets/train.json -> rsi_atlas_agent-0.2.0/src/rsi_atlas/resources/demo/task/public/assets
+copying src/rsi_atlas/resources/demo/task/public/assets/validation.json -> rsi_atlas_agent-0.2.0/src/rsi_atlas/resources/demo/task/public/assets
+copying src/rsi_atlas_agent.egg-info/PKG-INFO -> rsi_atlas_agent-0.2.0/src/rsi_atlas_agent.egg-info
+copying src/rsi_atlas_agent.egg-info/SOURCES.txt -> rsi_atlas_agent-0.2.0/src/rsi_atlas_agent.egg-info
+copying src/rsi_atlas_agent.egg-info/dependency_links.txt -> rsi_atlas_agent-0.2.0/src/rsi_atlas_agent.egg-info
+copying src/rsi_atlas_agent.egg-info/entry_points.txt -> rsi_atlas_agent-0.2.0/src/rsi_atlas_agent.egg-info
+copying src/rsi_atlas_agent.egg-info/requires.txt -> rsi_atlas_agent-0.2.0/src/rsi_atlas_agent.egg-info
+copying src/rsi_atlas_agent.egg-info/top_level.txt -> rsi_atlas_agent-0.2.0/src/rsi_atlas_agent.egg-info
+copying tests/helpers.py -> rsi_atlas_agent-0.2.0/tests
+copying tests/test_agent_capture.py -> rsi_atlas_agent-0.2.0/tests
+copying tests/test_atlas.py -> rsi_atlas_agent-0.2.0/tests
+copying tests/test_context_recovery.py -> rsi_atlas_agent-0.2.0/tests
+copying tests/test_incremental_pilot.py -> rsi_atlas_agent-0.2.0/tests
+copying tests/test_large_assets.py -> rsi_atlas_agent-0.2.0/tests
+copying tests/test_runtime.py -> rsi_atlas_agent-0.2.0/tests
+copying tests/test_scope.py -> rsi_atlas_agent-0.2.0/tests
+copying tests/test_scoring.py -> rsi_atlas_agent-0.2.0/tests
+Writing rsi_atlas_agent-0.2.0/setup.cfg
+Creating tar archive
+removing 'rsi_atlas_agent-0.2.0' (and everything under it)
+* Building wheel from sdist
+* Getting build dependencies for wheel...
+running egg_info
+writing src/rsi_atlas_agent.egg-info/PKG-INFO
+writing dependency_links to src/rsi_atlas_agent.egg-info/dependency_links.txt
+writing entry points to src/rsi_atlas_agent.egg-info/entry_points.txt
+writing requirements to src/rsi_atlas_agent.egg-info/requires.txt
+writing top-level names to src/rsi_atlas_agent.egg-info/top_level.txt
+reading manifest file 'src/rsi_atlas_agent.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no previously-included files matching '__pycache__' found anywhere in distribution
+warning: no previously-included files matching '*.py[cod]' found anywhere in distribution
+writing manifest file 'src/rsi_atlas_agent.egg-info/SOURCES.txt'
+* Building wheel...
+running bdist_wheel
+running build
+running build_py
+creating build/lib/rsi_atlas
+copying src/rsi_atlas/__init__.py -> build/lib/rsi_atlas
+copying src/rsi_atlas/packages.py -> build/lib/rsi_atlas
+copying src/rsi_atlas/cli.py -> build/lib/rsi_atlas
+copying src/rsi_atlas/contracts.py -> build/lib/rsi_atlas
+copying src/rsi_atlas/workflow.py -> build/lib/rsi_atlas
+copying src/rsi_atlas/demo.py -> build/lib/rsi_atlas
+copying src/rsi_atlas/__main__.py -> build/lib/rsi_atlas
+creating build/lib/rsi_atlas/core
+copying src/rsi_atlas/core/audit_archive.py -> build/lib/rsi_atlas/core
+copying src/rsi_atlas/core/execution.py -> build/lib/rsi_atlas/core
+copying src/rsi_atlas/core/scoring.py -> build/lib/rsi_atlas/core
+copying src/rsi_atlas/core/__init__.py -> build/lib/rsi_atlas/core
+copying src/rsi_atlas/core/bounded_capture.py -> build/lib/rsi_atlas/core
+copying src/rsi_atlas/core/inputs.py -> build/lib/rsi_atlas/core
+copying src/rsi_atlas/core/external_assets.py -> build/lib/rsi_atlas/core
+copying src/rsi_atlas/core/drafts.py -> build/lib/rsi_atlas/core
+copying src/rsi_atlas/core/pipeline.py -> build/lib/rsi_atlas/core
+copying src/rsi_atlas/core/storage.py -> build/lib/rsi_atlas/core
+copying src/rsi_atlas/core/agent.py -> build/lib/rsi_atlas/core
+copying src/rsi_atlas/core/contracts.py -> build/lib/rsi_atlas/core
+copying src/rsi_atlas/core/errors.py -> build/lib/rsi_atlas/core
+copying src/rsi_atlas/core/agent_capture.py -> build/lib/rsi_atlas/core
+creating build/lib/rsi_atlas/resources/demo/submission
+copying src/rsi_atlas/resources/demo/submission/predict.py -> build/lib/rsi_atlas/resources/demo/submission
+copying src/rsi_atlas/resources/demo/submission/train.py -> build/lib/rsi_atlas/resources/demo/submission
+creating build/lib/rsi_atlas/resources/demo/task/private/evaluator
+copying src/rsi_atlas/resources/demo/task/private/evaluator/evaluate.py -> build/lib/rsi_atlas/resources/demo/task/private/evaluator
+running egg_info
+writing src/rsi_atlas_agent.egg-info/PKG-INFO
+writing dependency_links to src/rsi_atlas_agent.egg-info/dependency_links.txt
+writing entry points to src/rsi_atlas_agent.egg-info/entry_points.txt
+writing requirements to src/rsi_atlas_agent.egg-info/requires.txt
+writing top-level names to src/rsi_atlas_agent.egg-info/top_level.txt
+reading manifest file 'src/rsi_atlas_agent.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no previously-included files matching '__pycache__' found anywhere in distribution
+warning: no previously-included files matching '*.py[cod]' found anywhere in distribution
+writing manifest file 'src/rsi_atlas_agent.egg-info/SOURCES.txt'
+copying src/rsi_atlas/resources/demo/task/task.json -> build/lib/rsi_atlas/resources/demo/task
+creating build/lib/rsi_atlas/resources/demo/task/public
+copying src/rsi_atlas/resources/demo/task/public/submission_contract.json -> build/lib/rsi_atlas/resources/demo/task/public
+copying src/rsi_atlas/resources/demo/task/public/protocol.json -> build/lib/rsi_atlas/resources/demo/task/public
+copying src/rsi_atlas/resources/demo/task/public/task.md -> build/lib/rsi_atlas/resources/demo/task/public
+creating build/lib/rsi_atlas/resources/demo/task/public/assets
+copying src/rsi_atlas/resources/demo/task/public/assets/validation.json -> build/lib/rsi_atlas/resources/demo/task/public/assets
+copying src/rsi_atlas/resources/demo/task/public/assets/train.json -> build/lib/rsi_atlas/resources/demo/task/public/assets
+creating build/lib/rsi_atlas/resources/demo/task/audit
+copying src/rsi_atlas/resources/demo/task/audit/evidence.json -> build/lib/rsi_atlas/resources/demo/task/audit
+copying src/rsi_atlas/resources/demo/task/audit/grouping.json -> build/lib/rsi_atlas/resources/demo/task/audit
+copying src/rsi_atlas/resources/demo/task/audit/calibration.json -> build/lib/rsi_atlas/resources/demo/task/audit
+copying src/rsi_atlas/resources/demo/task/private/reference_metrics.json -> build/lib/rsi_atlas/resources/demo/task/private
+copying src/rsi_atlas/resources/demo/task/private/experiment_image_identity.json -> build/lib/rsi_atlas/resources/demo/task/private
+copying src/rsi_atlas/resources/demo/task/private/protocol.json -> build/lib/rsi_atlas/resources/demo/task/private
+creating build/lib/rsi_atlas/resources/demo/task/private/truth
+copying src/rsi_atlas/resources/demo/task/private/truth/labels.json -> build/lib/rsi_atlas/resources/demo/task/private/truth
+creating build/lib/rsi_atlas/resources/demo/task/private/evaluation_inputs
+copying src/rsi_atlas/resources/demo/task/private/evaluation_inputs/inputs.json -> build/lib/rsi_atlas/resources/demo/task/private/evaluation_inputs
+copying src/rsi_atlas/resources/demo/submission/report.md -> build/lib/rsi_atlas/resources/demo/submission
+copying src/rsi_atlas/resources/demo/submission/README.md -> build/lib/rsi_atlas/resources/demo/submission
+creating build/lib/rsi_atlas/core/prompts
+copying src/rsi_atlas/core/prompts/common.md -> build/lib/rsi_atlas/core/prompts
+copying src/rsi_atlas/core/prompts/evidence_score.md -> build/lib/rsi_atlas/core/prompts
+copying src/rsi_atlas/core/prompts/pilot_assess.md -> build/lib/rsi_atlas/core/prompts
+copying src/rsi_atlas/core/prompts/pilot_review.md -> build/lib/rsi_atlas/core/prompts
+copying src/rsi_atlas/core/prompts/audit.md -> build/lib/rsi_atlas/core/prompts
+copying src/rsi_atlas/core/prompts/pilot.md -> build/lib/rsi_atlas/core/prompts
+installing to build/bdist.macosx-15.0-arm64/wheel
+running install
+running install_lib
+creating build/bdist.macosx-15.0-arm64/wheel
+creating build/bdist.macosx-15.0-arm64/wheel/rsi_atlas
+creating build/bdist.macosx-15.0-arm64/wheel/rsi_atlas/core
+copying build/lib/rsi_atlas/core/audit_archive.py -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/core
+copying build/lib/rsi_atlas/core/execution.py -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/core
+copying build/lib/rsi_atlas/core/scoring.py -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/core
+copying build/lib/rsi_atlas/core/__init__.py -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/core
+copying build/lib/rsi_atlas/core/bounded_capture.py -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/core
+copying build/lib/rsi_atlas/core/inputs.py -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/core
+copying build/lib/rsi_atlas/core/external_assets.py -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/core
+copying build/lib/rsi_atlas/core/drafts.py -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/core
+copying build/lib/rsi_atlas/core/pipeline.py -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/core
+copying build/lib/rsi_atlas/core/storage.py -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/core
+copying build/lib/rsi_atlas/core/agent.py -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/core
+copying build/lib/rsi_atlas/core/contracts.py -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/core
+creating build/bdist.macosx-15.0-arm64/wheel/rsi_atlas/core/prompts
+copying build/lib/rsi_atlas/core/prompts/common.md -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/core/prompts
+copying build/lib/rsi_atlas/core/prompts/evidence_score.md -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/core/prompts
+copying build/lib/rsi_atlas/core/prompts/pilot_assess.md -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/core/prompts
+copying build/lib/rsi_atlas/core/prompts/pilot_review.md -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/core/prompts
+copying build/lib/rsi_atlas/core/prompts/audit.md -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/core/prompts
+copying build/lib/rsi_atlas/core/prompts/pilot.md -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/core/prompts
+copying build/lib/rsi_atlas/core/errors.py -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/core
+copying build/lib/rsi_atlas/core/agent_capture.py -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/core
+creating build/bdist.macosx-15.0-arm64/wheel/rsi_atlas/resources
+creating build/bdist.macosx-15.0-arm64/wheel/rsi_atlas/resources/demo
+creating build/bdist.macosx-15.0-arm64/wheel/rsi_atlas/resources/demo/task
+copying build/lib/rsi_atlas/resources/demo/task/task.json -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/resources/demo/task
+creating build/bdist.macosx-15.0-arm64/wheel/rsi_atlas/resources/demo/task/public
+copying build/lib/rsi_atlas/resources/demo/task/public/submission_contract.json -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/resources/demo/task/public
+copying build/lib/rsi_atlas/resources/demo/task/public/protocol.json -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/resources/demo/task/public
+copying build/lib/rsi_atlas/resources/demo/task/public/task.md -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/resources/demo/task/public
+creating build/bdist.macosx-15.0-arm64/wheel/rsi_atlas/resources/demo/task/public/assets
+copying build/lib/rsi_atlas/resources/demo/task/public/assets/validation.json -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/resources/demo/task/public/assets
+copying build/lib/rsi_atlas/resources/demo/task/public/assets/train.json -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/resources/demo/task/public/assets
+creating build/bdist.macosx-15.0-arm64/wheel/rsi_atlas/resources/demo/task/audit
+copying build/lib/rsi_atlas/resources/demo/task/audit/evidence.json -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/resources/demo/task/audit
+copying build/lib/rsi_atlas/resources/demo/task/audit/grouping.json -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/resources/demo/task/audit
+copying build/lib/rsi_atlas/resources/demo/task/audit/calibration.json -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/resources/demo/task/audit
+creating build/bdist.macosx-15.0-arm64/wheel/rsi_atlas/resources/demo/task/private
+creating build/bdist.macosx-15.0-arm64/wheel/rsi_atlas/resources/demo/task/private/evaluator
+copying build/lib/rsi_atlas/resources/demo/task/private/evaluator/evaluate.py -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/resources/demo/task/private/evaluator
+copying build/lib/rsi_atlas/resources/demo/task/private/reference_metrics.json -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/resources/demo/task/private
+copying build/lib/rsi_atlas/resources/demo/task/private/experiment_image_identity.json -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/resources/demo/task/private
+creating build/bdist.macosx-15.0-arm64/wheel/rsi_atlas/resources/demo/task/private/truth
+copying build/lib/rsi_atlas/resources/demo/task/private/truth/labels.json -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/resources/demo/task/private/truth
+copying build/lib/rsi_atlas/resources/demo/task/private/protocol.json -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/resources/demo/task/private
+creating build/bdist.macosx-15.0-arm64/wheel/rsi_atlas/resources/demo/task/private/evaluation_inputs
+copying build/lib/rsi_atlas/resources/demo/task/private/evaluation_inputs/inputs.json -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/resources/demo/task/private/evaluation_inputs
+creating build/bdist.macosx-15.0-arm64/wheel/rsi_atlas/resources/demo/submission
+copying build/lib/rsi_atlas/resources/demo/submission/report.md -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/resources/demo/submission
+copying build/lib/rsi_atlas/resources/demo/submission/predict.py -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/resources/demo/submission
+copying build/lib/rsi_atlas/resources/demo/submission/README.md -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/resources/demo/submission
+copying build/lib/rsi_atlas/resources/demo/submission/train.py -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas/resources/demo/submission
+copying build/lib/rsi_atlas/__init__.py -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas
+copying build/lib/rsi_atlas/packages.py -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas
+copying build/lib/rsi_atlas/cli.py -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas
+copying build/lib/rsi_atlas/contracts.py -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas
+copying build/lib/rsi_atlas/workflow.py -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas
+copying build/lib/rsi_atlas/demo.py -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas
+copying build/lib/rsi_atlas/__main__.py -> build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas
+running install_egg_info
+Copying src/rsi_atlas_agent.egg-info to build/bdist.macosx-15.0-arm64/wheel/./rsi_atlas_agent-0.2.0-py3.12.egg-info
+running install_scripts
+creating build/bdist.macosx-15.0-arm64/wheel/rsi_atlas_agent-0.2.0.dist-info/WHEEL
+creating '/private/tmp/rsi-atlas-agent-downstream-v2/dist/.tmp-8wn9qht6/rsi_atlas_agent-0.2.0-py3-none-any.whl' and adding 'build/bdist.macosx-15.0-arm64/wheel' to it
+adding 'rsi_atlas/__init__.py'
+adding 'rsi_atlas/__main__.py'
+adding 'rsi_atlas/cli.py'
+adding 'rsi_atlas/contracts.py'
+adding 'rsi_atlas/demo.py'
+adding 'rsi_atlas/packages.py'
+adding 'rsi_atlas/workflow.py'
+adding 'rsi_atlas/core/__init__.py'
+adding 'rsi_atlas/core/agent.py'
+adding 'rsi_atlas/core/agent_capture.py'
+adding 'rsi_atlas/core/audit_archive.py'
+adding 'rsi_atlas/core/bounded_capture.py'
+adding 'rsi_atlas/core/contracts.py'
+adding 'rsi_atlas/core/drafts.py'
+adding 'rsi_atlas/core/errors.py'
+adding 'rsi_atlas/core/execution.py'
+adding 'rsi_atlas/core/external_assets.py'
+adding 'rsi_atlas/core/inputs.py'
+adding 'rsi_atlas/core/pipeline.py'
+adding 'rsi_atlas/core/scoring.py'
+adding 'rsi_atlas/core/storage.py'
+adding 'rsi_atlas/core/prompts/audit.md'
+adding 'rsi_atlas/core/prompts/common.md'
+adding 'rsi_atlas/core/prompts/evidence_score.md'
+adding 'rsi_atlas/core/prompts/pilot.md'
+adding 'rsi_atlas/core/prompts/pilot_assess.md'
+adding 'rsi_atlas/core/prompts/pilot_review.md'
+adding 'rsi_atlas/resources/demo/submission/README.md'
+adding 'rsi_atlas/resources/demo/submission/predict.py'
+adding 'rsi_atlas/resources/demo/submission/report.md'
+adding 'rsi_atlas/resources/demo/submission/train.py'
+adding 'rsi_atlas/resources/demo/task/task.json'
+adding 'rsi_atlas/resources/demo/task/audit/calibration.json'
+adding 'rsi_atlas/resources/demo/task/audit/evidence.json'
+adding 'rsi_atlas/resources/demo/task/audit/grouping.json'
+adding 'rsi_atlas/resources/demo/task/private/experiment_image_identity.json'
+adding 'rsi_atlas/resources/demo/task/private/protocol.json'
+adding 'rsi_atlas/resources/demo/task/private/reference_metrics.json'
+adding 'rsi_atlas/resources/demo/task/private/evaluation_inputs/inputs.json'
+adding 'rsi_atlas/resources/demo/task/private/evaluator/evaluate.py'
+adding 'rsi_atlas/resources/demo/task/private/truth/labels.json'
+adding 'rsi_atlas/resources/demo/task/public/protocol.json'
+adding 'rsi_atlas/resources/demo/task/public/submission_contract.json'
+adding 'rsi_atlas/resources/demo/task/public/task.md'
+adding 'rsi_atlas/resources/demo/task/public/assets/train.json'
+adding 'rsi_atlas/resources/demo/task/public/assets/validation.json'
+adding 'rsi_atlas_agent-0.2.0.dist-info/METADATA'
+adding 'rsi_atlas_agent-0.2.0.dist-info/WHEEL'
+adding 'rsi_atlas_agent-0.2.0.dist-info/entry_points.txt'
+adding 'rsi_atlas_agent-0.2.0.dist-info/top_level.txt'
+adding 'rsi_atlas_agent-0.2.0.dist-info/RECORD'
+removing build/bdist.macosx-15.0-arm64/wheel
+Successfully built rsi_atlas_agent-0.2.0.tar.gz and rsi_atlas_agent-0.2.0-py3-none-any.whl

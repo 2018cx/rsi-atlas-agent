@@ -1,0 +1,9 @@
+{
+  "schema": "rsi_atlas_task_v1",
+  "task_id": "toy-threshold",
+  "title": "合成阈值分类演示",
+  "version": "demo-v1",
+  "synthetic": true,
+  "task_type": "generic_research",
+  "source_note": "内置教学数据，不对应真实论文。"
+}

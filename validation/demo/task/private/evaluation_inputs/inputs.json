@@ -1,0 +1,36 @@
+{
+  "samples": [
+    {
+      "sample_id": "test-0",
+      "x": -4
+    },
+    {
+      "sample_id": "test-1",
+      "x": -3
+    },
+    {
+      "sample_id": "test-2",
+      "x": -2
+    },
+    {
+      "sample_id": "test-3",
+      "x": -1
+    },
+    {
+      "sample_id": "test-4",
+      "x": 0.2
+    },
+    {
+      "sample_id": "test-5",
+      "x": 0.4
+    },
+    {
+      "sample_id": "test-6",
+      "x": 2
+    },
+    {
+      "sample_id": "test-7",
+      "x": 3
+    }
+  ]
+}

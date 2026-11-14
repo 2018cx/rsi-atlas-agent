@@ -1,0 +1,7 @@
+{
+  "group_id": "toy-only",
+  "group_keys": [
+    "benchmark:synthetic-threshold"
+  ],
+  "policy": "All examples are one synthetic demonstration, not independent generalization."
+}

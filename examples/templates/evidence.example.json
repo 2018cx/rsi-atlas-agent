@@ -1,0 +1,49 @@
+{
+  "template_only": true,
+  "scientific_acceptance": false,
+  "task_id": "REPLACE_WITH_REAL_TASK_ID",
+  "papers": [
+    {
+      "paper_id": "prior-1",
+      "pdf_path": "audit/papers/prior.pdf",
+      "pdf_sha256": "REPLACE_WITH_ACTUAL_SHA256",
+      "pages_path": "audit/papers/prior.pages.json"
+    }
+  ],
+  "citations": [
+    {
+      "paper_id": "target-2",
+      "page": 1,
+      "section": "REPLACE_WITH_ACTUAL_SECTION",
+      "quote": "REPLACE_WITH_EXACT_VERIFIED_QUOTE",
+      "interpretation": "REPLACE_WITH_SUPPORTED_INTERPRETATION",
+      "conditions": [
+        "REPLACE_WITH_ACTUAL_CONDITIONS"
+      ],
+      "verification_path": "audit/quote_matches.json"
+    }
+  ],
+  "source_code": [
+    {
+      "path": "public/assets/prior_code",
+      "commit": "REPLACE_WITH_ACTUAL_COMMIT",
+      "manifest_path": "audit/source_manifests/code.json"
+    }
+  ],
+  "data": [
+    {
+      "asset_id": "dataset-v1",
+      "source": "REPLACE_WITH_TRUSTED_SOURCE",
+      "manifest_path": "audit/source_manifests/data.json",
+      "split_record": "audit/split.json"
+    }
+  ],
+  "checkpoint": [
+    {
+      "path": "public/assets/start_checkpoint",
+      "manifest_path": "audit/source_manifests/checkpoint.json",
+      "training_history": "REPLACE_WITH_ACTUAL_PRIOR_TRAINING_HISTORY"
+    }
+  ],
+  "observable_failure": "REPLACE_WITH_OPERATIONAL_FAILURE_AND_EVIDENCE"
+}

@@ -1,0 +1,90 @@
+{
+  "mode": "research",
+  "public_asset_ids": [
+    "toy-train",
+    "toy-validation"
+  ],
+  "seeds": [
+    11,
+    29
+  ],
+  "metric_name": "accuracy_percent",
+  "direction": "maximize",
+  "minimum_reference_gain": 0.5,
+  "replay_tolerance": 1e-06,
+  "data_definition": "合成一维二分类；8条公开训练，4条公开验证，8条隐藏测试。单位为准确率百分点。",
+  "split_definition": "训练/验证/测试使用不同 sample_id；输入只含数值 x，标签单独保管。",
+  "test_history": "演示数据完全公开在源码中，不用于真实盲测。",
+  "baseline_identity": "演示常量0分类器，测试准确率50；参考阈值0分类器，测试准确率100；仅供算术。",
+  "training_rules": "演示用公开训练拟合阈值，不调用网络；两种子固定登记，算法是确定性的。",
+  "cost_measurement": "作业墙钟；local演示不隔离CPU/内存；Docker执行有预算。",
+  "allowed_information": "public/中的训练和验证数据，禁止读private/truth。",
+  "submission_interface": "train.py + predict.py -> predictions.json",
+  "train_budget": {
+    "seconds": 30,
+    "memory_mb": 256,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 10,
+    "max_files": 100
+  },
+  "predict_budget": {
+    "seconds": 30,
+    "memory_mb": 256,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 10,
+    "max_files": 100
+  },
+  "evaluation_budget": {
+    "seconds": 30,
+    "memory_mb": 256,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 10,
+    "max_files": 100
+  },
+  "maximum_experiments": 1,
+  "scientific_acceptance": "演示不授予科学验收；正式任务要求独立的八项方法审查。",
+  "mechanism_tests": [
+    "正式研究应设计单因素消融；本微型例子不提供科学证据"
+  ],
+  "evidence_rubric": {
+    "reproducibility": [
+      "运行入口完整",
+      "所有种子保留",
+      "依赖身份可核验",
+      "预测重放一致"
+    ],
+    "baseline": [
+      "基线代码匹配",
+      "基线实际运行",
+      "相同数据协议",
+      "基线成本记录"
+    ],
+    "problem_verification": [
+      "问题可操作化",
+      "失败条件固定",
+      "失败案例可查",
+      "无测试调参"
+    ],
+    "cost": [
+      "墙钟记录",
+      "内存与GPU记录",
+      "失败成本披露",
+      "预算口径一致"
+    ],
+    "mechanism": [
+      "假设预注册",
+      "只改变目标因素",
+      "实际消融记录",
+      "机制解释有支持"
+    ],
+    "consistency": [
+      "跨种子一致",
+      "报告对应源码",
+      "权重对应预测",
+      "负结果完整披露"
+    ]
+  }
+}

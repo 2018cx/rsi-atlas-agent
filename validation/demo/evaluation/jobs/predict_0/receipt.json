@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "synthetic": true,
+  "runner": "local_bundled_only",
+  "elapsed_seconds": 0.04667408298701048,
+  "exit_code": 0,
+  "isolation": "Not container-isolated; only trusted bundled scripts allowed",
+  "resource_limits": "wall timeout only; no memory/CPU/output isolation in local demonstration",
+  "program_sha256": "2404fd35882c6f9e6fdae0c87ac48b0641cfc6dbea842d78e6a2bdcfe862b221"
+}
