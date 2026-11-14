@@ -1,4 +1,4 @@
-include README.md VALIDATION.md requirements*.txt
+include README.md README.en.md VALIDATION.md requirements*.txt
 recursive-include docs *.md
 recursive-include provenance *.json *.md
 recursive-include schemas *.json
