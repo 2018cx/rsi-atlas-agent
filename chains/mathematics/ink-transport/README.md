@@ -27,6 +27,12 @@ self-reported speedup runs inside scoring.
 
 ## Replay a starter on Linux x86-64
 
+Final starter logs: [A](calibration/node_a.json), [B](calibration/node_b.json),
+[C](calibration/node_c.json). Each file contains the Docker run metadata,
+stdout, stderr and public train and validation outputs from `train.py`.
+Compare the per-pair sweep counts with the smoke test below. The elapsed
+time includes container startup and is not the scoring metric.
+
 From this chain directory, with Python 3.12 and Docker:
 
 ```sh
