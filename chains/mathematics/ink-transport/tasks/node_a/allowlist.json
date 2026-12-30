@@ -1,6 +1,7 @@
 [
   "LICENSES.md",
   "NODE.md",
+  "assets/data/examples.json",
   "assets/data/inputs.json",
   "assets/data/train.json",
   "assets/data/validation.json",

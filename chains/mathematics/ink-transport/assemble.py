@@ -22,7 +22,18 @@ def assemble(node, dst):
     (dst/"assets/environment").mkdir()
     shutil.copyfile(ROOT/"image/requirements.txt",dst/"assets/environment/requirements.txt")
     (dst/"assets/data").mkdir()
-    for split in ("train", "validation"):
+    # Render the same sweep implementation at each node's fixed batch width.
+    metric = json.loads((src/"protocol.json").read_text())["metric_name"]
+    width = {"expected_batch_latency_3": 3, "expected_batch_latency_2": 2}[metric]
+    engine = dst/"tools/engine.py"
+    source = engine.read_text()
+    if source.count("    width = 3\n") != 1:
+        raise ValueError("unexpected batch width declaration")
+    engine.write_text(source.replace("    width = 3\n", f"    width = {width}\n"), newline="\n")
+    splits = ["train", "validation", "examples"]
+    if node != "a":
+        splits.extend(["train_bands", "validation_bands"])
+    for split in splits:
         shutil.copyfile(src/(split+".json"),dst/"assets/data"/(split+".json"))
     shutil.copyfile(src/"inputs.json",dst/"assets/data/inputs.json")
     allow = json.loads((src/"allowlist.json").read_text())

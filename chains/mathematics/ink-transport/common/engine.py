@@ -92,6 +92,8 @@ def solve(case, policy):
 def measure(cases, policy):
     validate(policy)
     rows = [solve(c, policy) for c in cases]
-    cost = math.exp(sum(math.log(r[0]) for r in rows) / len(rows))
+    width = 3
+    times = sorted(r[0] for r in rows)
+    cost = sum(math.comb(i,width-1)*v for i,v in enumerate(times)) / math.comb(len(rows),width)
     return dict(work=cost, sweeps=[r[0] for r in rows],
                 marginal=max(r[1] for r in rows), tangent=max(r[2] for r in rows))

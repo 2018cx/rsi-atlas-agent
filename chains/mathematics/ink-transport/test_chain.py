@@ -1,5 +1,7 @@
 """Public checks: identities, not just comparison to one controller."""
+import itertools
 import json
+import runpy
 import sys
 import tempfile
 import unittest
@@ -24,13 +26,24 @@ class TestChain(unittest.TestCase):
                 self.assertEqual(read(root/"assets/data/inputs.json"),{"node":"node_"+n})
                 self.assertEqual(sum(read(root/"rubric.json")["weights"].values()),100)
                 policy = read(root/"assets/prior_code/policy.json")
+                measure = runpy.run_path(str(root/"tools/engine.py"))["measure"]
+                control = read(ROOT/f"calibration/node_{n}.json")["public_control_replay"]
+                examples = read(root/"assets/data/examples.json")
+                self.assertTrue(examples)
+                for row in examples:
+                    self.assertEqual(row["input"]["node"], "node_"+n)
+                    self.assertEqual(len(row["output"]), 2 if n=="b" else 3)
+                    self.assertTrue(np.isfinite(row["output"]).all())
                 for split in ("train","validation"):
                     groups = read(root/f"assets/data/{split}.json")
                     self.assertEqual(sorted(map(int,groups)),[11,29,47])
-                    for cases in groups.values():
+                    for seed,cases in groups.items():
                         self.assertEqual(len(cases),6)
                         self.assertEqual(len(cases[0]["modes"]),dict(a=0,b=2,c=6)[n])
-                        stats = engine.measure(cases,policy)
+                        stats = measure(cases,policy)
+                        self.assertEqual(stats["sweeps"],control[split][seed]["sweeps"])
+                        batches = itertools.combinations(stats["sweeps"],3 if n=="a" else 2)
+                        self.assertAlmostEqual(stats["work"],np.mean([max(b) for b in batches]))
                         self.assertLessEqual(stats["marginal"],3e-9)
                         self.assertLessEqual(stats["tangent"],2e-8)
 

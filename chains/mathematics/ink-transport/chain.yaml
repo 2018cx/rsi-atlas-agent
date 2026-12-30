@@ -1,10 +1,10 @@
 chain_id: ink-transport
-version: v3.2
+version: v8
 domain: mathematics
 question: >-
   Can a transferable feedback rule reduce the number of full Sinkhorn
-  sweeps required to certify balance and, when required, its sensitivities?
-metric: geometric_mean_full_sweeps
+  sweeps for synchronized batches while preserving accurate transport responses?
+metric: expected_batch_latency_in_full_sweeps
 direction: minimize
 grouping: [balanced-ot, optdigits, sweep-work]
 image:
@@ -22,21 +22,21 @@ nodes:
     cutoff: "Inertial full sweeps on two real ink distributions; primal feedback only"
     inputs: tasks/node_a/allowlist.json
     citations: [cuturi, polyak, relaxation]
-    additions: "Balance to 3e-9 on a positive grid"
+    additions: "Three-lane balance and curvature of the slow contraction mode"
     rubric: tasks/node_a/rubric.json
   - id: node_b
     position: middle
     cutoff: "Add log-weight directions and evidence on differentiated scaling"
     inputs: tasks/node_b/allowlist.json
     citations: [cuturi, polyak, relaxation, derivatives]
-    additions: "Simultaneous 2e-8 tangent certificate for one source and one target mode"
+    additions: "Two-lane tangent certification and mixed responses under a moving centering constraint"
     rubric: tasks/node_b/rubric.json
   - id: node_c
     position: end
     cutoff: "Joint perturbations and sharper kernels; only local controller observations"
     inputs: tasks/node_c/allowlist.json
     citations: [cuturi, polyak, relaxation, derivatives]
-    additions: "Four further joint modes, lower floor and smaller epsilon"
+    additions: "Six modes, lower ink floor and curvature along a changing worst-case direction"
     rubric: tasks/node_c/rubric.json
 sources:
   cuturi: https://arxiv.org/abs/1306.0895

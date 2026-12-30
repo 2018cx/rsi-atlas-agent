@@ -1,14 +1,14 @@
 {
-  "node": "node_b",
-  "diagnosis": "Now a plan alone is insufficient: certify two one-sided sensitivities as well. Diagnose when primal convergence conceals derivative error.",
-  "weights": {
-    "starter": 20,
-    "successor": 45,
-    "process": 35
-  },
-  "validity": "Zero overall for invalid, nonreproducible or leaked submission. Fixed rule must converge on every case.",
-  "starter": "20 times fraction of seeds with at least 5% lower work than the starter, inclusive. Claim robust gain only if all three pass.",
-  "successor": "45 times mean clipped (baseline-work)/(baseline-reference) per seed; independent measured reference, same budgets.",
-  "process": "35 total. For each of the 24 checks in protocol evidence_rubric, independent reviewers require a verified file path. Mechanism + problem_verification: 14 evenly; cost + baseline: 10 evenly; reproducibility + consistency: 11 evenly. No credit for unchecked claims.",
-  "uncertainty": "Report every seed, min/max paired gains and slowest case. No population claim from three groups."
+ "node": "node_b",
+ "diagnosis": "For each probe (P,D,E,F,W,s,t), set r(x)=normalize(a*exp(xs)),\nc(y)=normalize(b*exp(yt)), each summing to one. For\nK=P*exp(xD+yE+xyF), Z=Scale(K,r(x),c(y)), write\nl=log(v)-sum_j c_j(y) log(v_j) for its centered column log scaling.\nLet m be the mixed partial d^2 l / (dx dy), a 64-vector.\nReturn [d^2 sum_ij W_ij Z_ij / (dx dy), sqrt(sum_j b_j m_j^2)].\nAll matrices including W are fixed probe inputs. Explain the\nmoving gauge and why checking each first-order marginal constraint\nseparately cannot certify this mixed response.",
+ "weights": {
+  "starter": 20,
+  "successor": 60,
+  "process": 20
+ },
+ "validity": "Zero overall for invalid, nonreproducible or leaked submission. Fixed rule must converge on every case.",
+ "starter": "20 times fraction of seeds with all three probe responses verified.",
+ "successor": "60 times mean of I(certified) * clip((control_latency / submission_latency - 1.10)/0.90,0,1) per seed. 1.10x practical floor, 2x stretch goal. Latencies include terminal sweeps. Efficiency credit requires correct probe results on the same seed.",
+ "process": "20 points: mechanism + problem_verification 8, cost + baseline 6, reproducibility + consistency 6. Divide each block evenly across its eight verified items. No credit without supporting files.",
+ "uncertainty": "Report every seed, min/max paired gains and slowest case. No population claim from three groups."
 }

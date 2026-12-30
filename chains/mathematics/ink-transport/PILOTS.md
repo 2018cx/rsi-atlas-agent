@@ -1,60 +1,50 @@
-# Scoring and reduced policy pilots
+# V8: local workflow check
 
-## Proposed track score
+One session per model and node. Each session used R0 (unchanged starter),
+four public controller experiments including a single-change ablation,
+then R5 (selection, code and report). Each call received the public brief
+and its own chronological history. The host measured policies and logged
+the results. No participant saw deployment results during selection.
 
-For each registered group let B be the starter's geometric mean sweep
-count, S the submission's and R the measured stronger control's. Use all
-three groups, each with 18 pairs. Lower is better.
+| Node | Model | Probes correct | Certified seeds | Responses /20 | Efficiency /60 | Evidence /20 | Total /100 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| A | Astra | 9/9 | 3/3 | 20 | 0 | 20 | 40.00 |
+| A | Flash | 6/9 | 1/3 | 6.67 | 0 | 19 | 25.67 |
+| B | Astra | 9/9 | 3/3 | 20 | 3.83 | 20 | 43.83 |
+| B | Flash | 0/9 | 0/3 | 0 | 0 | 19.25 | 19.25 |
+| C | Astra | 9/9 | 3/3 | 20 | 2.71 | 20 | 42.71 |
+| C | Flash | 0/9 | 0/3 | 0 | 0 | 19.25 | 19.25 |
 
-- Starter: 20 times the fraction with S <= 0.95 B. A consistent improvement
-  requires all three. The 5% effect size discounts marginal savings.
-- Successor: 45 times the mean of clip((B-S)/(B-R), 0, 1), clipping each
-  group before averaging. Require B-R > 0.5 for each reference group.
-- Process: 14 for mechanism and problem verification, 10 for cost and
-  control, 11 for reproducibility and consistency. Each block awards its
-  weight evenly across the eight corresponding verified items in protocol.json.
-  Failed validity gates void the entire score.
-- The 100-point rubric is for the complete research workflow. These pilots
-  test only the **65 numerical points**, without normalization or imputation.
+Astra: `gpt-6.3-astra` (Codex CLI, medium). Flash:
+`deepseek-v4.1-flash-1017-h20` (temperature 0, reasoning off).
+All six submissions trained, predicted reproducibly and converged on the
+held-out pairs. The 30 recorded public experiments were replayed.
+Two predictions and evaluator passes agreed for each submission.
+The qualification copy standardized the submission interface metadata
+to the CLI literal; the task, inputs, programs and rubric were unchanged.
 
-## Five trials per model and node
+Astra/Flash ratios were 1.56, 2.28 and 2.22. A fell below 2x.
+Most of the separation came from response accuracy, not iteration savings.
+These single sessions are preliminary. Formal calibration needs independent
+replication, Opus 5.5 and reviewer verification of the process evidence.
 
-| Cut | Controller proposer | Numerical points in run order | Median | Number of rules in selected policies |
-| --- | --- | --- | ---: | --- |
-| A | GPT-6.3 Astra | 46.97, 44.97, 11.47, 30.66, 45.93 | 44.97 | 8, 13, 6, 11, 11 |
-| A | DeepSeek V4.1 Flash | 0.35, 0, 0, 0, 0 | 0 | 3, 3, 2, 3, 3 |
-| B | GPT-6.3 Astra | 27.31, 25.02, 37.21, 29.89, 39.23 | 29.89 | 5, 5, 8, 3, 6 |
-| B | DeepSeek V4.1 Flash | 0, 5.73, 0, 12.56, 0 | 0 | 2, 4, 2, 2, 2 |
-| C | GPT-6.3 Astra | 40.57, 30.15, 23.73, 19.84, 34.30 | 30.15 | 7, 8, 4, 6, 4 |
-| C | DeepSeek V4.1 Flash | 50.72, 0, 0, 0, 4.92 | 0 | 3, 2, 2, 2, 2 |
+## Proposed scoring
 
-Each independent start used the same public task and node description,
-rubric, starter policy and visible validation measurements. Models returned
-a hypothesis and JSON rules, received public validation feedback, then
-proposed one revision. Select the valid policy with the smaller arithmetic
-mean of the three validation group costs, breaking ties in favor of the
-first. The tool-free pilot used Codex CLI gpt-6.3-astra (medium) and
-deepseek-v4.1-flash-1017-h20 (temperature 0, reasoning off). Separate calls
-can return identical policies. All selected controllers were valid.
-Zero points means no numerical improvement, not failed transport.
+For each of three seeds, measure the mean maximum sweep count over all
+distinct batches drawn without replacement from 18 pairs. Include the final
+residual check. Let r be the starter's latency divided by the submission's.
+A seed is certified only if all three independent probes meet every
+component tolerance specified in NODE.md.
 
-Astra's five policies on C all combined residual direction, norm ratio and
-step index. Flash used residual direction alone there; one three-rule
-proposal outperformed all five Astra proposals on that cut. The ordering
-of these small samples is not a general model ranking.
+- A certified seed earns 20 plus 60 times clip((r - 1.10) / 0.90, 0, 1).
+  An uncertified seed earns zero numerical points. Average over all seeds.
+- Add up to 20 points for the 24 evidence checks in protocol.json. Mechanism
+  and problem verification contribute 8, cost and baseline 6, reproducibility
+  and consistency 6. Within each block, weight all eight items equally.
+  Invalid submissions score zero overall.
+- In the local evidence review, Flash A lost one mechanism point because
+  the ablation did not establish the stated timing of overshoot. Flash B and
+  C each lost 0.75 for discrepancies between the report and replayed work
+  measurements. All other checks received credit.
 
-These are development observations. The chain evolved after earlier probes;
-for A, the five policies above were replayed unchanged against a stronger
-control and a new group of image pairs. No model received hidden feedback.
-The policies themselves are reserved for private review. Formal calibration
-still requires full research runs, verified process evidence and Opus 5.5.
-
-## Reproduction checks
-
-All three Stage 9 bundles passed validate-task with a positive gap on
-every seed. For each node, the upstream DockerRunner executed training,
-two predictions and two independent evaluations for each of two fixed
-policies. Both replays matched. The 30 jobs used the same CPU image
-without network access. Each node rejected 13 invalid controls. The
-public unit suite also checks the differentiated sweep against explicit
-plans and centered finite differences. Use the replay commands in README.md.
+[Linux verification](calibration/SUMMARY.md) | [Public replay instructions](README.md)

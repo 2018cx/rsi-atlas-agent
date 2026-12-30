@@ -15,9 +15,9 @@ of code inheritance. See the per-node NODE.md files for sources.
 
 | Node | New requirement | Epsilon | Modes | Ink floor |
 | --- | --- | --- | ---: | ---: |
-| A | Balance all 64 columns after exact row normalization | .013 to .026 | 0 | .4 |
-| B | Also certify derivatives for independent source and target reweightings | .0115 to .0235 | 2 | .2 |
-| C | Handle joint perturbations as mass becomes more concentrated | .009 to .022 | 6 | .08 |
+| A | Balance the plan and diagnose curvature of its slow mode | .013 to .026 | 0 | .4 |
+| B | Certify independent source and target tangents and recover a mixed response | .00585 to .0078; .019 to .026 | 2 | .2 |
+| C | Recover the changing worst direction under joint perturbations | .0056 to .008; .016 to .024 | 6 | .08 |
 
 A small primal residual need not imply an accurate response. At C the slow
 direction can also change between pairs. Evaluate one rule list across all
@@ -29,7 +29,7 @@ self-reported speedup runs inside scoring.
 
 Final starter logs: [A](calibration/node_a.json), [B](calibration/node_b.json),
 [C](calibration/node_c.json). Each file contains the Docker run metadata,
-stdout, stderr and public train and validation outputs from `train.py`.
+stdout and matching per-case public measurements from the two R0 controls.
 Compare the per-pair sweep counts with the smoke test below. The elapsed
 time includes container startup and is not the scoring metric.
 
@@ -53,8 +53,10 @@ checkout, another node, calibration records or the separate evaluator.
 The assembler copies the common files into each self-contained workspace,
 checks its allowlist, and has no private dependency. The baseline entry
 points in assets/prior_code use the standard PC environment (see
-common/submission_contract.json). The manifest in assets/data/inputs.json
-is a sample of the deployment request.
+common/submission_contract.json). The node-only manifest in assets/data/inputs.json
+is for the starter. For a local response check, add a probes array containing
+the input objects from assets/data/examples.json. Full deployment supplies
+nine independent probes, separate from the speed measurement pairs.
 
 Use the same immutable image ID for all jobs. A rebuild may change Docker
 metadata; use the saved image from the contributor for identity-bound
@@ -68,18 +70,17 @@ writer pool. Designed log-mass perturbations are applied to real images.
 Sampling units are pairs, not independent estimates of population accuracy.
 The pilot data should not be used as a reusable leaderboard.
 
-Proposed v0.4 allocation: **20** for repeatable gains over the starter
-(credit each seed with a reduction of at least 5%),
-**45** for the fraction of the measured reference gap closed and **35**
-for verified research evidence. A tiny speedup should get less credit than
-reaching a stronger method. Each rubric gives the exact formula. Require
+V8 measures the expected slowest lane over all batches of distinct pairs
+within each seed. A runs three lanes; B and C run two. The proposed rubric
+assigns **20** to accurate response predictions, **60** to acceleration on
+certified seeds and **20** to verified research evidence. Require
 a valid, repeatable solve of every pair. Reject leakage, extra observations
 or a change of operator. Preserve failed branches; at most six experiments,
 including an unchanged one-shot control and one single-factor ablation.
 The reviewer verifies the chronological ledger and rejects over-budget runs.
 The half-sweep threshold in protocol.json is the minimum technical gap for
-accepting a reference in the generic CLI; the 5% threshold is the practical
-gain for the proposed chain rubric. These are different tests.
+accepting a reference in the generic CLI; the proposed efficiency score
+starts above a 1.10x ratio to the starter.
 
 The repository at f0272d2 uses a generic 10/30/60 composite and a fixed
 model configuration. The separate reviewer-side score adapter consumes

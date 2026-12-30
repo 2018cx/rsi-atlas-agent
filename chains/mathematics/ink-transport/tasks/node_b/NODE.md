@@ -1,12 +1,56 @@
-# Differentiate the balance
+# Mixed response of a rebalanced map
 
-Now a plan alone is insufficient: certify two one-sided sensitivities as well. Diagnose when primal convergence conceals derivative error.
+In addition to minimizing latency, supply the response observables below.
+Deployment includes 9 independent probes. Each has a positive 64 by 64
+matrix P of total mass one. Write a,b for its row and column sums.
+Scale(K,r,c) denotes the unique matrix diag(u) K diag(v) with row sums r
+and column sums c. Products inside exp and kernel tilts are elementwise.
+All derivatives below are evaluated at zero and are derivatives, not
+Taylor coefficients. Compute the response of the exactly balanced
+matrix, not that of a finite iteration or a branch decision.
+Inputs are JSON numbers in double precision. Use NumPy only.
+For each probe (P,D,E,F,W,s,t), set r(x)=normalize(a*exp(xs)),
+c(y)=normalize(b*exp(yt)), each summing to one. For
+K=P*exp(xD+yE+xyF), Z=Scale(K,r(x),c(y)), write
+l=log(v)-sum_j c_j(y) log(v_j) for its centered column log scaling.
+Let m be the mixed partial d^2 l / (dx dy), a 64-vector.
+Return [d^2 sum_ij W_ij Z_ij / (dx dy), sqrt(sum_j b_j m_j^2)].
+All matrices including W are fixed probe inputs. Explain the
+moving gauge and why checking each first-order marginal constraint
+separately cannot certify this mixed response.
 
-Inputs: epsilon in [0.0115,0.0235],
-floor 0.2, diagonal weights in [0.8,1.25], 2 modes.
-Each hidden seed has 18 new pairs. The frozen controller uses [w,m,h] =
-[1.55, 0.15, 0] when residual cosine is below 0.81, [2.43, 0.4, 0] otherwise.
-This is an empirical adaptation, not a published timing. The earlier control used threshold, low and high branches (0.82, [1.55, 0.15, 0], [2.4, 0.38, 0]); here the high branch adds more inertia for slower modes.
+The prediction input PC_INPUTS/inputs.json has node and probes (list).
+Output predictions.json with exactly node, policy and responses.
+responses must be a list in probe order of finite numeric lists.
+A probe passes only when every component has absolute error at most
+1e-6 * (1+abs(truth)). Every three consecutive probes belong to
+one scoring seed (11,29,47 in order). A seed is certified if all
+three pass. The fixed policy must be selected on validation before
+seeing probes. Do not modify it at prediction. Responses are computed
+separately in predict.py; no probe-specific public/policy searches.
+Missing or wrong response values earn no certification on the affected
+seeds. The starter omits all responses as an uncertified control.
+Public worked input/output pairs are at assets/data/examples.json.
+
+Each seed has equal numbers of pairs in the epsilon bands [0.00585,0.0078] and [0.019,0.026].
+The diagonal metric has entries u and 1/u in either order, with u in [1.10,1.40].
+Floor 0.2; 2 modes; 18 hidden pairs per seed.
+One rule list must transfer across both regularization bands and both orientations of an area-preserving diagonal metric. Include a paired ablation and compare the sweep tail across the two bands.
+The starter extends the two-regime control with an additional high-alignment branch.
+The ordered rules in assets/prior_code/policy.json define it exactly.
+
+
+Measure the expected latency of a synchronous batch of 2 distinct pairs
+sampled uniformly without replacement within one seed. Each lane runs
+independently; the slowest pair determines batch sweeps. Average over all
+subsets exactly, including terminal checks. No simulated hardware timing.
+The deployment width is three lanes for balance alone, two for responses.
+Report per-seed latency, individual mean and slowest pair; distinguish
+throughput from latency. In your ablation change one scalar or toggle
+one mechanism, not two independently tunable coefficients at once.
+Precommit to selecting the lowest arithmetic mean validation latency
+across all three seeds among R0 through R4 valid on both splits, breaking
+exact ties by earlier round. Include the ablation. Report any failures.
 
 Method context: [Cuturi (2013)](https://arxiv.org/abs/1306.0895) supplies
 the entropy-regularized scaling formulation. [Thibault et al.](https://arxiv.org/abs/1711.01851)

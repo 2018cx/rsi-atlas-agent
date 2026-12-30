@@ -49,7 +49,7 @@ case missing tolerance within 1800 sweeps invalidates the submission.
 1. Replay the frozen starter using the public splits. Each split is a JSON
    map from seed to six pairs. Train on train.json only. Use validation.json
    for diagnostics and selection; a separate writer population is sealed.
-   The same policy applies across all seeds. Lower geometric mean sweeps per
+   The same policy applies across all seeds. Lower expected batch latency per
    seed is better. See rubric.json for effect and evidence rules.
 2. State a falsifiable hypothesis before each round. At most six rounds
    including the starter, a single-change ablation and the final selection.
@@ -63,5 +63,5 @@ case missing tolerance within 1800 sweeps invalidates the submission.
    results. Report limits and regressions as well as gains.
 4. The host retrains from scratch, invokes prediction twice and independently
    replays the controller each time. See submission_contract.json. The
-   deployment manifest supplies the node name only: deploy one frozen rule
+   manifest includes response probes: deploy one frozen rule
    list, not an image-specific solution. Public tools are read-only.
