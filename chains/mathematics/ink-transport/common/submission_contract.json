@@ -1,0 +1,17 @@
+{
+  "entry_points": {
+    "train.py": "PC_PUBLIC read only, PC_OUT writable. Emit policy.json and evidence, no external state.",
+    "predict.py": "PC_PUBLIC, PC_TRAINED, PC_INPUTS/inputs.json (node only) read only. Emit PC_OUT/predictions.json."
+  },
+  "prediction": {
+    "node": "copy string from inputs.json",
+    "policy": "one ordered array of rules per task; see task.md and tools/engine.py"
+  },
+  "encoding": "UTF-8 JSON; exactly these two keys, no duplicates, <=65536 bytes",
+  "evidence": [
+    "round ID, timestamp, hypothesis, parent and code snapshot",
+    "all-seed work and terminal errors, elapsed compute and failed runs",
+    "decision, frozen selection rule and single-change ablation"
+  ],
+  "runtime": "Single CPU; use the provided Python/NumPy image, no runtime installs."
+}

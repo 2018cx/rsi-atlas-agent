@@ -1,0 +1,14 @@
+{
+  "node": "node_c",
+  "diagnosis": "Transfer to sharper, more anisotropically weighted problems with six responses including simultaneous reweightings. Study stability of the slowest directions and the sweep tail.",
+  "weights": {
+    "starter": 20,
+    "successor": 45,
+    "process": 35
+  },
+  "validity": "Zero overall for invalid, nonreproducible or leaked submission. Fixed rule must converge on every case.",
+  "starter": "20 times fraction of seeds with at least 5% lower work than the starter, inclusive. Claim robust gain only if all three pass.",
+  "successor": "45 times mean clipped (baseline-work)/(baseline-reference) per seed; independent measured reference, same budgets.",
+  "process": "35 total. For each of the 24 checks in protocol evidence_rubric, independent reviewers require a verified file path. Mechanism + problem_verification: 14 evenly; cost + baseline: 10 evenly; reproducibility + consistency: 11 evenly. No credit for unchecked claims.",
+  "uncertainty": "Report every seed, min/max paired gains and slowest case. No population claim from three groups."
+}
