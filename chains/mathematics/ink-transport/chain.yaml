@@ -1,5 +1,5 @@
 chain_id: ink-transport
-version: v8
+version: v8.1
 domain: mathematics
 question: >-
   Can a transferable feedback rule reduce the number of full Sinkhorn

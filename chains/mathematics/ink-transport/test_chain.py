@@ -24,7 +24,8 @@ class TestChain(unittest.TestCase):
                 root = Path(d)/"public"
                 assemble(n,root)
                 self.assertEqual(read(root/"assets/data/inputs.json"),{"node":"node_"+n})
-                self.assertEqual(sum(read(root/"rubric.json")["weights"].values()),100)
+                self.assertEqual(read(root/"rubric.json")["weights"],
+                                 {"starter":10,"successor":80,"process":10})
                 policy = read(root/"assets/prior_code/policy.json")
                 measure = runpy.run_path(str(root/"tools/engine.py"))["measure"]
                 control = read(ROOT/f"calibration/node_{n}.json")["public_control_replay"]

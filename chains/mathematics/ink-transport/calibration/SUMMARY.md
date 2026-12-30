@@ -14,4 +14,14 @@ and passed all nine independent response probes per node. The unchanged
 starter has no probe answers. The private materials are available to
 assigned reviewers separately.
 
-See [the two-model check](../PILOTS.md) for all V8 development scores.
+## V8.1 calibration request
+
+The starter logs above still apply. A retains its original reference.
+The revised B and C references each passed two matching local prediction
+and evaluation replays and all nine probes. The original Linux reference
+receipts above apply to V8, not the replacement controllers.
+
+Please coordinate shared Linux compute and API credits for three nodes,
+three models and five independent sessions per model per node. Confirm
+the rubric and replay the private package on Linux before starting.
+See the [retrospective pilot comparison](../PILOTS.md).

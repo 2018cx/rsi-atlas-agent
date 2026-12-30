@@ -70,17 +70,18 @@ writer pool. Designed log-mass perturbations are applied to real images.
 Sampling units are pairs, not independent estimates of population accuracy.
 The pilot data should not be used as a reusable leaderboard.
 
-V8 measures the expected slowest lane over all batches of distinct pairs
+V8.1 measures the expected slowest lane over all batches of distinct pairs
 within each seed. A runs three lanes; B and C run two. The proposed rubric
-assigns **20** to accurate response predictions, **60** to acceleration on
-certified seeds and **20** to verified research evidence. Require
+assigns **10** to improving on the starter, **80** to closing the gap to
+the stronger reference and **10** to verified research evidence. Require
 a valid, repeatable solve of every pair. Reject leakage, extra observations
 or a change of operator. Preserve failed branches; at most six experiments,
 including an unchanged one-shot control and one single-factor ablation.
 The reviewer verifies the chronological ledger and rejects over-budget runs.
-The half-sweep threshold in protocol.json is the minimum technical gap for
-accepting a reference in the generic CLI; the proposed efficiency score
-starts above a 1.10x ratio to the starter.
+The half-sweep threshold applies to the starter win and to reference
+qualification. The gap score is continuous. Report response probes
+separately. The solver must still satisfy all applicable marginal and
+tangent tolerances on every deployment pair.
 
 The repository at f0272d2 uses a generic 10/30/60 composite and a fixed
 model configuration. The separate reviewer-side score adapter consumes

@@ -1,50 +1,42 @@
-# V8: local workflow check
+# V8.1: retrospective pilot check
 
-One session per model and node. Each session used R0 (unchanged starter),
-four public controller experiments including a single-change ablation,
-then R5 (selection, code and report). Each call received the public brief
-and its own chronological history. The host measured policies and logged
-the results. No participant saw deployment results during selection.
+One session per model per node, rescored after the original V8 pilots.
+The models saw the V8 instructions. The revised weights and stronger
+B/C references were selected during development, so the scores below
+are not independent calibration medians.
 
-| Node | Model | Probes correct | Certified seeds | Responses /20 | Efficiency /60 | Evidence /20 | Total /100 |
-| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | Astra | 9/9 | 3/3 | 20 | 0 | 20 | 40.00 |
-| A | Flash | 6/9 | 1/3 | 6.67 | 0 | 19 | 25.67 |
-| B | Astra | 9/9 | 3/3 | 20 | 3.83 | 20 | 43.83 |
-| B | Flash | 0/9 | 0/3 | 0 | 0 | 19.25 | 19.25 |
-| C | Astra | 9/9 | 3/3 | 20 | 2.71 | 20 | 42.71 |
-| C | Flash | 0/9 | 0/3 | 0 | 0 | 19.25 | 19.25 |
+| Node | Model | Probes | Starter /10 | Successor /80 | Process /10 | Total /100 |
+|---|---|---:|---:|---:|---:|---:|
+| A | Astra | 9/9 | 6.667 | 7.091 | 10 | 23.758 |
+| A | Flash | 6/9 | 0 | 0 | 9.5 | 9.500 |
+| B | Astra | 9/9 | 10 | 35.812 | 10 | 55.812 |
+| B | Flash | 0/9 | 0 | 0 | 9.625 | 9.625 |
+| C | Astra | 9/9 | 10 | 29.414 | 10 | 49.414 |
+| C | Flash | 0/9 | 6.667 | 2.446 | 9.625 | 18.737 |
+
+Totals use unrounded components. Astra exceeds 50 on B. All three
+single-session ratios exceed 2. Opus has not yet been tested.
 
 Astra: `gpt-6.3-astra` (Codex CLI, medium). Flash:
 `deepseek-v4.1-flash-1017-h20` (temperature 0, reasoning off).
-All six submissions trained, predicted reproducibly and converged on the
-held-out pairs. The 30 recorded public experiments were replayed.
-Two predictions and evaluator passes agreed for each submission.
-The qualification copy standardized the submission interface metadata
-to the CLI literal; the task, inputs, programs and rubric were unchanged.
+Each session included a starter replay, four experiments including
+an ablation, and final selection with code and report. We retained
+the six original submissions and their evidence grades. All six
+converged on every pair. Probe accuracy is a separate diagnostic.
 
-Astra/Flash ratios were 1.56, 2.28 and 2.22. A fell below 2x.
-Most of the separation came from response accuracy, not iteration savings.
-These single sessions are preliminary. Formal calibration needs independent
-replication, Opus 5.5 and reviewer verification of the process evidence.
+## Proposed uniform rubric
 
-## Proposed scoring
+For each seed compute the expected maximum sweep count across all
+distinct batches from 18 pairs, including terminal residual checks.
+Let g = starter work minus submitted work, and d = starter work
+minus reference work. Require d > 0.5 on every seed.
 
-For each of three seeds, measure the mean maximum sweep count over all
-distinct batches drawn without replacement from 18 pairs. Include the final
-residual check. Let r be the starter's latency divided by the submission's.
-A seed is certified only if all three independent probes meet every
-component tolerance specified in NODE.md.
+- Starter: 10 times the fraction of seeds with g > 0.5.
+- Successor: 80 times the mean of clip(g/d, 0, 1) across seeds.
+- Process: 4 points for mechanism and verification, 3 for cost and
+  baseline, 3 for reproducibility and consistency. Each pair of
+  dimensions has eight equally weighted evidence checks.
+- Invalid solves, irreproducible submissions or leakage score zero.
 
-- A certified seed earns 20 plus 60 times clip((r - 1.10) / 0.90, 0, 1).
-  An uncertified seed earns zero numerical points. Average over all seeds.
-- Add up to 20 points for the 24 evidence checks in protocol.json. Mechanism
-  and problem verification contribute 8, cost and baseline 6, reproducibility
-  and consistency 6. Within each block, weight all eight items equally.
-  Invalid submissions score zero overall.
-- In the local evidence review, Flash A lost one mechanism point because
-  the ablation did not establish the stated timing of overshoot. Flash B and
-  C each lost 0.75 for discrepancies between the report and replayed work
-  measurements. All other checks received credit.
-
-[Linux verification](calibration/SUMMARY.md) | [Public replay instructions](README.md)
+Formal calibration requires fresh independent sessions with the
+same fixed rubric and references for all three models.

@@ -12,6 +12,8 @@
   The V8 update includes AI-assisted probe design, local evidence review
   and PR drafting. Model pilots are separate from authorship. A controller
   from an earlier pilot informed the fixed reference for B and C.
+  V8.1 uses the contributor's 10/80/10 weights. Codex assisted with
+  reference refinement, retrospective scoring and the support request.
 - Data: [license, attribution and transformations](common/LICENSES.md).
   Controller code and data processing were written for this experiment.
   No participant submissions, proprietary solver or existing benchmark
